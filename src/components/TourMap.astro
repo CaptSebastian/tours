@@ -9,7 +9,7 @@ const points = data
   ? stops.filter((s) => data.points[s.number]).map((s) => ({ n: s.number, t: s.title, p: data.points[s.number] }))
   : [];
 ---
-<div class="map tour-map" aria-label={label} data-locate={t(lang, 'map.locate')} data-locate-error={t(lang, 'map.locateError')} data-locate-denied={t(lang, 'map.locateDenied')} data-route={JSON.stringify(data?.route ?? [])} data-points={JSON.stringify(points)}>
+<div class="map tour-map" aria-label={label} data-locate={t(lang, 'map.locate')} data-locate-error={t(lang, 'map.locateError')} data-locate-denied={t(lang, 'map.locateDenied')} data-near={t(lang, 'map.near')} data-route={JSON.stringify(data?.route ?? [])} data-points={JSON.stringify(points)}>
     <div class="tour-map-canvas"></div>
   </div>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
@@ -25,14 +25,14 @@ const points = data
         maxZoom: 19,
         attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
       }).addTo(map);
-      L.polyline(route, { color: '#ffffff', weight: 8, opacity: .9, lineJoin: 'round', lineCap: 'round' }).addTo(map);
-      const line = L.polyline(route, { color: '#17405c', weight: 4, opacity: .9, lineJoin: 'round', lineCap: 'round' }).addTo(map);
+      if (route.length) L.polyline(route, { color: '#ffffff', weight: 8, opacity: .9, lineJoin: 'round', lineCap: 'round' }).addTo(map);
+      const line = route.length ? L.polyline(route, { color: '#17405c', weight: 4, opacity: .9, lineJoin: 'round', lineCap: 'round' }).addTo(map) : null;
       for (const s of points) {
         const icon = L.divIcon({ className: 'map-num', html: `<span>${s.n}</span>`, iconSize: [30, 30], iconAnchor: [15, 15] });
         L.marker(s.p, { icon, title: `${s.n}. ${s.t}`, keyboard: true }).addTo(map)
           .on('click', () => { location.hash = `stop-${s.n}`; });
       }
-      map.fitBounds(line.getBounds(), { padding: [28, 28] });
+      map.fitBounds(line ? line.getBounds() : L.latLngBounds(points.map((s) => s.p)), { padding: [28, 28] });
 
       // "U bent hier": pas na een tik op de knop, zodat de telefoon niet ongevraagd om de locatie vraagt.
       if ('geolocation' in navigator) {
@@ -50,8 +50,19 @@ const points = data
         });
         const ctl = new Locate().addTo(map);
         let dot, ring, watching = false, centered = false;
+        const near = L.DomUtil.create('a', 'map-near');
+        near.hidden = true;
+        const NearCtl = L.Control.extend({ options: { position: 'bottomleft' }, onAdd() { L.DomEvent.disableClickPropagation(near); return near; } });
+        new NearCtl().addTo(map);
+        function showNearest(ll) {
+          let best = null, bd = Infinity;
+          for (const s of points) { const d = map.distance(ll, s.p); if (d < bd) { bd = d; best = s; } }
+          if (best && bd < 250) { near.hidden = false; near.href = `#stop-${best.n}`; near.textContent = el.dataset.near.replace('{n}', best.n); }
+          else near.hidden = true;
+        }
         function show(pos) {
           const ll = [pos.coords.latitude, pos.coords.longitude];
+          showNearest(ll);
           ctl.btn.classList.remove('is-busy'); ctl.btn.classList.add('is-on');
           ctl.btn.textContent = el.dataset.locate;
           if (!dot) {
