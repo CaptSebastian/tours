@@ -10,6 +10,9 @@ import { paused } from '../shortlinks.mjs';
 export interface Stop {
   id: string;
   number: number;
+  /** Wat in de cirkel staat als dat niet het nummer zelf is (bv. '4b'), en het anker op de pagina */
+  label?: string;
+  anchor?: string;
   title: string;
   images?: string[];
   caption?: string;
@@ -78,7 +81,7 @@ export function getTour(slug: string, lang: string): Tour {
     intro: tr?.intro ?? base.intro,
     credit: tr?.credit ?? base.credit,
     card: { ...base.card, ...tr?.card },
-    stops: base.stops.map((s) => ({ ...s, originalTitle: s.title, ...tr?.stops?.[s.id] })),
+    stops: base.stops.map((s) => ({ ...s, originalTitle: s.originalTitle ?? s.title, ...tr?.stops?.[s.id] })),
     fallback: missing,
   };
 }

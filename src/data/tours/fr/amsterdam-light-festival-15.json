@@ -21,8 +21,8 @@
       "title": "Transmission fragmentée"
     },
     "schaduwlevens": {
-      "body": "<p>Vies d'ombre est un triptyque : une seule histoire, montrée en trois lieux le long du parcours.</p><p id=\"stop-4a\"><span class=\"part-label\">4a · Hôtel de ville</span>Le premier de trois lieux où le combat pour l'espace à Amsterdam est montré derrière les façades. À l'hôtel de ville, il s'agit de ce que fait le pouvoir public face à la crise du logement. Un metteur en scène, un architecte et un artiste numérique ont construit un décor et l'ont filmé en cinq jours. Les loyers tournent souvent autour de 2 500 € par mois. Certains d'entre vous le savent déjà.</p><p id=\"stop-4b\"><span class=\"part-label\">4b · Weesperflat</span>Le deuxième lieu : le Weesperflat, avec environ 250 logements étudiants. Il est question des étudiants et du marché des étudiants internationaux. On cuisine dans une boîte à chaussures et on se fait expulser. Une partie est réelle, comme les murs qui poussent et les portes qui s'ouvrent, le reste est de l'animation.</p><p id=\"stop-4c\"><span class=\"part-label\">4c · Sweets Hotel</span>Le troisième lieu : le Sweets Hotel, dans l'ancienne maison du pontier près de l'Hortus. Il évoque le tourisme, et la façon dont Amsterdam donne une seconde vie aux bâtiments vides en les transformant en logements. Politique, étudiants et touristes, tous tirent sur une même ville.</p>",
-      "title": "Vies d'ombre"
+      "title": "Vies d'ombre 1",
+      "body": "<p>Vies d'ombre est un triptyque : une seule histoire, montrée en trois lieux le long du parcours.</p><p><span class=\"part-label\">Hôtel de ville</span>Le premier de trois lieux où le combat pour l'espace à Amsterdam est montré derrière les façades. À l'hôtel de ville, il s'agit de ce que fait le pouvoir public face à la crise du logement. Un metteur en scène, un architecte et un artiste numérique ont construit un décor et l'ont filmé en cinq jours. Les loyers tournent souvent autour de 2 500 € par mois. Certains d'entre vous le savent déjà.</p>"
     },
     "unbound": {
       "body": "<p>La Stopera : hôtel de ville et opéra dans un même bâtiment. Quand il a été construit, les Amstellodamois ont protesté sous le slogan « Stop de Opera », d'où le nom. Beaucoup le trouvent aussi un peu laid. Mario Carrillo, du Mexique, remplit ces rectangles vides de couleurs fluides, créées avec du code. Agréable à regarder. Parfois légèrement troublant. C'est voulu.</p>",
@@ -83,6 +83,14 @@
     "liquid-reveries": {
       "body": "<p>On dirait une nappe de pétrole sur le NEMO. C'est du savon. Nicky Assmann tire des films de savon vers le haut et laisse la lumière faire le reste : lent, turbulent, un peu comme la météo ces derniers temps. La façade en cuivre du NEMO change aussi, verdissant lentement par oxydation. Deux choses façonnées par la nature, selon des calendriers assez différents. Merci d'avoir navigué avec moi ce soir.</p>",
       "title": "Rêveries liquides"
+    },
+    "schaduwlevens-2": {
+      "title": "Vies d'ombre 2",
+      "body": "<p><span class=\"part-label\">Weesperflat</span>Le deuxième lieu : le Weesperflat, avec environ 250 logements étudiants. Il est question des étudiants et du marché des étudiants internationaux. On cuisine dans une boîte à chaussures et on se fait expulser. Une partie est réelle, comme les murs qui poussent et les portes qui s'ouvrent, le reste est de l'animation.</p>"
+    },
+    "schaduwlevens-3": {
+      "title": "Vies d'ombre 3",
+      "body": "<p><span class=\"part-label\">Sweets Hotel</span>Le troisième lieu : le Sweets Hotel, dans l'ancienne maison du pontier près de l'Hortus. Il évoque le tourisme, et la façon dont Amsterdam donne une seconde vie aux bâtiments vides en les transformant en logements. Politique, étudiants et touristes, tous tirent sur une même ville.</p>"
     }
   }
 }

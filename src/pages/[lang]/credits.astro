@@ -14,7 +14,7 @@ const groups = getTours(lang)
   .map((tour) => {
     const rows: { label: string; credit: Credit }[] = [];
     if (tour.cardCredit) rows.push({ label: tour.card.title, credit: tour.cardCredit });
-    for (const s of tour.stops) if (s.photoCredit) rows.push({ label: `${s.number}. ${s.title}`, credit: s.photoCredit });
+    for (const s of tour.stops) if (s.photoCredit) rows.push({ label: `${s.label ?? s.number}. ${s.title}`, credit: s.photoCredit });
     if (tour.endCredit) rows.push({ label: '♥', credit: tour.endCredit });
     return { tour, rows };
   })

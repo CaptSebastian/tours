@@ -21,8 +21,8 @@
       "title": "Fragmentaryczny przekaz"
     },
     "schaduwlevens": {
-      "body": "<p>Życie w cieniu to tryptyk: jedna opowieść pokazana w trzech miejscach na trasie.</p><p id=\"stop-4a\"><span class=\"part-label\">4a · Ratusz</span>Pierwsze z trzech miejsc, w których walka o przestrzeń w Amsterdamie pokazana jest za fasadami. Na ratuszu chodzi o to, co władze robią w sprawie kryzysu mieszkaniowego. Reżyser teatralny, architekt i artysta mediów zbudowali scenografię i nagrywali ją pięć dni. Czynsze są tu często w okolicach 2500 € miesięcznie. Niektórzy z was już to wiedzą.</p><p id=\"stop-4b\"><span class=\"part-label\">4b · Weesperflat</span>Drugie miejsce: Weesperflat, z około 250 mieszkaniami studenckimi. Chodzi o studentów i międzynarodowy rynek studencki. Ludzie gotują w pudełku po butach i są eksmitowani. Część jest prawdziwa, jak ściany, które napierają, i drzwi, które się otwierają; reszta to animacja.</p><p id=\"stop-4c\"><span class=\"part-label\">4c · Sweets Hotel</span>Trzecie miejsce: Sweets Hotel, w dawnym domku mostowego przy Hortusie. Symbolizuje turystykę i to, jak Amsterdam daje pustym budynkom drugie życie jako mieszkania. Polityka, studenci i turyści, wszyscy ciągną jedno miasto.</p>",
-      "title": "Życie w cieniu"
+      "title": "Życie w cieniu 1",
+      "body": "<p>Życie w cieniu to tryptyk: jedna opowieść pokazana w trzech miejscach na trasie.</p><p><span class=\"part-label\">Ratusz</span>Pierwsze z trzech miejsc, w których walka o przestrzeń w Amsterdamie pokazana jest za fasadami. Na ratuszu chodzi o to, co władze robią w sprawie kryzysu mieszkaniowego. Reżyser teatralny, architekt i artysta mediów zbudowali scenografię i nagrywali ją pięć dni. Czynsze są tu często w okolicach 2500 € miesięcznie. Niektórzy z was już to wiedzą.</p>"
     },
     "unbound": {
       "body": "<p>Stopera: ratusz i opera w jednym budynku. Gdy go budowano, amsterdamczycy protestowali pod hasłem „Stop de Opera”, stąd nazwa. Wielu uważa go też za trochę brzydki. Mario Carrillo z Meksyku wypełnia te puste prostokąty płynnym kolorem, stworzonym kodem. Przyjemny dla oka. Czasem lekko niepokojący. Tak ma być.</p>",
@@ -83,6 +83,14 @@
     "liquid-reveries": {
       "body": "<p>Wygląda jak plama ropy na NEMO. To mydło. Nicky Assmann wyciąga w górę błony mydlane i resztę zostawia światłu: powolne, burzliwe, trochę jak ostatnio pogoda. Miedziana fasada NEMO też się zmienia, powoli zielenieje przez utlenianie. Dwie rzeczy kształtowane przez naturę, w dość różnym tempie. Dziękuję, że płynęliście dziś ze mną.</p>",
       "title": "Płynne marzenia"
+    },
+    "schaduwlevens-2": {
+      "title": "Życie w cieniu 2",
+      "body": "<p><span class=\"part-label\">Weesperflat</span>Drugie miejsce: Weesperflat, z około 250 mieszkaniami studenckimi. Chodzi o studentów i międzynarodowy rynek studencki. Ludzie gotują w pudełku po butach i są eksmitowani. Część jest prawdziwa, jak ściany, które napierają, i drzwi, które się otwierają; reszta to animacja.</p>"
+    },
+    "schaduwlevens-3": {
+      "title": "Życie w cieniu 3",
+      "body": "<p><span class=\"part-label\">Sweets Hotel</span>Trzecie miejsce: Sweets Hotel, w dawnym domku mostowego przy Hortusie. Symbolizuje turystykę i to, jak Amsterdam daje pustym budynkom drugie życie jako mieszkania. Polityka, studenci i turyści, wszyscy ciągną jedno miasto.</p>"
     }
   }
 }

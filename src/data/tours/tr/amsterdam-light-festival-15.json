@@ -21,8 +21,8 @@
       "title": "Parçalanmış yayın"
     },
     "schaduwlevens": {
-      "body": "<p>Gölge hayatlar üç parçalı bir eserdir: tek bir hikâye, güzergâh boyunca üç yerde gösteriliyor.</p><p id=\"stop-4a\"><span class=\"part-label\">4a · Belediye</span>Amsterdam'da yer mücadelesinin cephelerin ardında gösterildiği üç yerden ilki. Belediye binasında konu, hükümetin konut krizi için ne yaptığı. Bir tiyatro yönetmeni, bir mimar ve bir medya sanatçısı bir dekor kurdu ve beş günde filme aldı. Buradaki kiralar sık sık ayda yaklaşık 2.500 € civarında. Bazılarınız zaten biliyordur.</p><p id=\"stop-4b\"><span class=\"part-label\">4b · Weesperflat</span>İkinci yer: yaklaşık 250 öğrenci konutu olan Weesperflat. Konu öğrenciler ve uluslararası öğrenci pazarı. İnsanlar bir ayakkabı kutusunda yemek yapıyor ve tahliye ediliyor. Bir kısmı gerçek, itilen duvarlar ve açılan kapılar gibi; gerisi animasyon.</p><p id=\"stop-4c\"><span class=\"part-label\">4c · Sweets Hotel</span>Üçüncü yer: Hortus yanındaki eski köprücü evinde Sweets Hotel. Turizmi ve Amsterdam'ın boş binalara konut olarak ikinci bir hayat vermesini temsil ediyor. Siyaset, öğrenciler ve turistler, hepsi tek bir şehri çekiştiriyor.</p>",
-      "title": "Gölge hayatlar"
+      "title": "Gölge hayatlar 1",
+      "body": "<p>Gölge hayatlar üç parçalı bir eserdir: tek bir hikâye, güzergâh boyunca üç yerde gösteriliyor.</p><p><span class=\"part-label\">Belediye</span>Amsterdam'da yer mücadelesinin cephelerin ardında gösterildiği üç yerden ilki. Belediye binasında konu, hükümetin konut krizi için ne yaptığı. Bir tiyatro yönetmeni, bir mimar ve bir medya sanatçısı bir dekor kurdu ve beş günde filme aldı. Buradaki kiralar sık sık ayda yaklaşık 2.500 € civarında. Bazılarınız zaten biliyordur.</p>"
     },
     "unbound": {
       "body": "<p>Stopera: tek binada belediye ve opera. Yapıldığında Amsterdamlılar “Stop de Opera” sloganıyla protesto etti, adı buradan geliyor. Birçok kişi ayrıca biraz çirkin buluyor. Meksikalı Mario Carrillo, o boş dikdörtgenleri kodla yaratılmış akışkan renklerle dolduruyor. Bakması hoş. Bazen hafifçe huzursuz edici. Amaç bu.</p>",
@@ -83,6 +83,14 @@
     "liquid-reveries": {
       "body": "<p>NEMO'da petrol sızıntısına benziyor. Sabun bu. Nicky Assmann sabun filmlerini yukarı çekiyor ve gerisini ışığa bırakıyor: yavaş, çalkantılı, son zamanlardaki hava gibi biraz. NEMO'nun bakır cephesi de değişiyor, oksidasyonla yavaşça yeşilleniyor. Doğanın şekillendirdiği iki şey, oldukça farklı zaman çizelgelerinde. Bu akşam benimle seyrettiğiniz için teşekkürler.</p>",
       "title": "Sıvı hayaller"
+    },
+    "schaduwlevens-2": {
+      "title": "Gölge hayatlar 2",
+      "body": "<p><span class=\"part-label\">Weesperflat</span>İkinci yer: yaklaşık 250 öğrenci konutu olan Weesperflat. Konu öğrenciler ve uluslararası öğrenci pazarı. İnsanlar bir ayakkabı kutusunda yemek yapıyor ve tahliye ediliyor. Bir kısmı gerçek, itilen duvarlar ve açılan kapılar gibi; gerisi animasyon.</p>"
+    },
+    "schaduwlevens-3": {
+      "title": "Gölge hayatlar 3",
+      "body": "<p><span class=\"part-label\">Sweets Hotel</span>Üçüncü yer: Hortus yanındaki eski köprücü evinde Sweets Hotel. Turizmi ve Amsterdam'ın boş binalara konut olarak ikinci bir hayat vermesini temsil ediyor. Siyaset, öğrenciler ve turistler, hepsi tek bir şehri çekiştiriyor.</p>"
     }
   }
 }

@@ -21,8 +21,8 @@
       "title": "Fragmenterad sändning"
     },
     "schaduwlevens": {
-      "body": "<p>Skuggliv är en triptyk: en berättelse, visad på tre platser längs rutten.</p><p id=\"stop-4a\"><span class=\"part-label\">4a · Stadshuset</span>Den första av tre platser där kampen om utrymme i Amsterdam visas bakom fasaderna. På Stadshuset handlar det om vad staten gör åt bostadskrisen. En teatermakare, en arkitekt och en mediekonstnär byggde en scen och filmade den på fem dagar. Hyrorna här ligger ofta runt 2 500 € i månaden. Några av er vet redan det.</p><p id=\"stop-4b\"><span class=\"part-label\">4b · Weesperflat</span>Den andra platsen: Weesperflat, med omkring 250 studentbostäder. Det handlar om studenter och den internationella studentmarknaden. Man lagar mat i en skokartong och blir vräkt. En del är verklig, som väggarna som trycker och dörrarna som öppnas, resten är animation.</p><p id=\"stop-4c\"><span class=\"part-label\">4c · Sweets Hotel</span>Den tredje platsen: Sweets Hotel, i det gamla brovaktarhuset vid Hortus. Det står för turism och för hur Amsterdam ger tomma byggnader ett andra liv som bostäder. Politik, studenter och turister, alla drar i samma stad.</p>",
-      "title": "Skuggliv"
+      "title": "Skuggliv 1",
+      "body": "<p>Skuggliv är en triptyk: en berättelse, visad på tre platser längs rutten.</p><p><span class=\"part-label\">Stadshuset</span>Den första av tre platser där kampen om utrymme i Amsterdam visas bakom fasaderna. På Stadshuset handlar det om vad staten gör åt bostadskrisen. En teatermakare, en arkitekt och en mediekonstnär byggde en scen och filmade den på fem dagar. Hyrorna här ligger ofta runt 2 500 € i månaden. Några av er vet redan det.</p>"
     },
     "unbound": {
       "body": "<p>Stopera: stadshus och opera i en och samma byggnad. När det byggdes protesterade amsterdamarna under parollen ”Stop de Opera”, därav namnet. Många tycker också att det är lite fult. Mario Carrillo från Mexiko fyller de tomma rektanglarna med flytande färg, skapad med kod. Behagligt att titta på. Ibland lätt obehagligt. Det är meningen.</p>",
@@ -83,6 +83,14 @@
     "liquid-reveries": {
       "body": "<p>Det ser ut som ett oljeutsläpp på NEMO. Det är tvål. Nicky Assmann drar tvålfilmer uppåt och låter ljuset sköta resten: långsamt, turbulent, lite som vädret på sistone. NEMO:s kopparfasad förändras också och blir långsamt grön genom oxidation. Två saker formade av naturen, på ganska olika tidsskalor. Tack för att ni seglade med mig i kväll.</p>",
       "title": "Flytande drömmerier"
+    },
+    "schaduwlevens-2": {
+      "title": "Skuggliv 2",
+      "body": "<p><span class=\"part-label\">Weesperflat</span>Den andra platsen: Weesperflat, med omkring 250 studentbostäder. Det handlar om studenter och den internationella studentmarknaden. Man lagar mat i en skokartong och blir vräkt. En del är verklig, som väggarna som trycker och dörrarna som öppnas, resten är animation.</p>"
+    },
+    "schaduwlevens-3": {
+      "title": "Skuggliv 3",
+      "body": "<p><span class=\"part-label\">Sweets Hotel</span>Den tredje platsen: Sweets Hotel, i det gamla brovaktarhuset vid Hortus. Det står för turism och för hur Amsterdam ger tomma byggnader ett andra liv som bostäder. Politik, studenter och turister, alla drar i samma stad.</p>"
     }
   }
 }

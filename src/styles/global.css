@@ -194,6 +194,8 @@ nav { display: flex; align-items: center; gap: .25rem; }
   .stop-text { padding: 1.75rem 2rem; align-self: stretch; }
 }
 
+@media (min-width: 760px) { .stop.no-media { grid-template-columns: 1fr; } }
+
 /* ===== Ga naar stop (zwevende knop) ===== */
 .jump { position: fixed; inset-inline-end: 16px; bottom: max(16px, env(safe-area-inset-bottom)); z-index: 20; }
 .jump summary {

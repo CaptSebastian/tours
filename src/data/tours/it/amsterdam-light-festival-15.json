@@ -21,8 +21,8 @@
       "title": "Trasmissione frammentata"
     },
     "schaduwlevens": {
-      "body": "<p>Vite d'ombra è un trittico: un'unica storia, mostrata in tre luoghi lungo il percorso.</p><p id=\"stop-4a\"><span class=\"part-label\">4a · Municipio</span>Il primo di tre luoghi in cui la lotta per lo spazio ad Amsterdam viene mostrata dietro le facciate. Al Municipio si parla di ciò che fa il governo contro la crisi abitativa. Un regista teatrale, un architetto e un media artist hanno costruito una scenografia e l'hanno filmata in cinque giorni. Gli affitti qui sono spesso intorno ai 2.500 € al mese. Alcuni di voi lo sanno già.</p><p id=\"stop-4b\"><span class=\"part-label\">4b · Weesperflat</span>Il secondo luogo: il Weesperflat, con circa 250 alloggi per studenti. Si parla di studenti e del mercato degli studenti internazionali. Si cucina in una scatola da scarpe e si viene sfrattati. Una parte è reale, come i muri che spingono e le porte che si aprono; il resto è animazione.</p><p id=\"stop-4c\"><span class=\"part-label\">4c · Sweets Hotel</span>Il terzo luogo: lo Sweets Hotel, nella vecchia casa del guardiano del ponte vicino all'Hortus. Rappresenta il turismo e il modo in cui Amsterdam dà una seconda vita agli edifici vuoti trasformandoli in abitazioni. Politica, studenti e turisti, tutti tirano la stessa città da parti diverse.</p>",
-      "title": "Vite d'ombra"
+      "title": "Vite d'ombra 1",
+      "body": "<p>Vite d'ombra è un trittico: un'unica storia, mostrata in tre luoghi lungo il percorso.</p><p><span class=\"part-label\">Municipio</span>Il primo di tre luoghi in cui la lotta per lo spazio ad Amsterdam viene mostrata dietro le facciate. Al Municipio si parla di ciò che fa il governo contro la crisi abitativa. Un regista teatrale, un architetto e un media artist hanno costruito una scenografia e l'hanno filmata in cinque giorni. Gli affitti qui sono spesso intorno ai 2.500 € al mese. Alcuni di voi lo sanno già.</p>"
     },
     "unbound": {
       "body": "<p>La Stopera: municipio e opera in un unico edificio. Quando fu costruito, gli amsterdamesi protestarono con lo slogan «Stop de Opera», da cui il nome. Molti lo trovano anche un po' brutto. Mario Carrillo, dal Messico, riempie quei rettangoli vuoti di colore fluido, creato con il codice. Piacevole da guardare. A volte leggermente inquietante. È voluto.</p>",
@@ -83,6 +83,14 @@
     "liquid-reveries": {
       "body": "<p>Sembra una chiazza di petrolio sul NEMO. È sapone. Nicky Assmann tira verso l'alto pellicole di sapone e lascia fare il resto alla luce: lento, turbolento, un po' come il tempo ultimamente. Anche la facciata in rame del NEMO cambia, diventando lentamente verde per ossidazione. Due cose modellate dalla natura, su tempi piuttosto diversi. Grazie per aver navigato con me stasera.</p>",
       "title": "Fantasticherie liquide"
+    },
+    "schaduwlevens-2": {
+      "title": "Vite d'ombra 2",
+      "body": "<p><span class=\"part-label\">Weesperflat</span>Il secondo luogo: il Weesperflat, con circa 250 alloggi per studenti. Si parla di studenti e del mercato degli studenti internazionali. Si cucina in una scatola da scarpe e si viene sfrattati. Una parte è reale, come i muri che spingono e le porte che si aprono; il resto è animazione.</p>"
+    },
+    "schaduwlevens-3": {
+      "title": "Vite d'ombra 3",
+      "body": "<p><span class=\"part-label\">Sweets Hotel</span>Il terzo luogo: lo Sweets Hotel, nella vecchia casa del guardiano del ponte vicino all'Hortus. Rappresenta il turismo e il modo in cui Amsterdam dà una seconda vita agli edifici vuoti trasformandoli in abitazioni. Politica, studenti e turisti, tutti tirano la stessa città da parti diverse.</p>"
     }
   }
 }

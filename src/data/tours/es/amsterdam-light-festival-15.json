@@ -21,8 +21,8 @@
       "title": "Transmisión fragmentada"
     },
     "schaduwlevens": {
-      "body": "<p>Vidas de sombra es un tríptico: una sola historia, mostrada en tres lugares del recorrido.</p><p id=\"stop-4a\"><span class=\"part-label\">4a · Ayuntamiento</span>El primero de tres lugares donde se muestra la lucha por el espacio en Ámsterdam detrás de las fachadas. En el Ayuntamiento trata de lo que hace el gobierno ante la crisis de la vivienda. Un director de teatro, un arquitecto y un artista de medios construyeron un decorado y lo filmaron en cinco días. Los alquileres aquí rondan a menudo los 2.500 € al mes. Algunos de ustedes ya lo saben.</p><p id=\"stop-4b\"><span class=\"part-label\">4b · Weesperflat</span>El segundo lugar: el Weesperflat, con unas 250 viviendas para estudiantes. Trata de los estudiantes y del mercado de estudiantes internacionales. La gente cocina en una caja de zapatos y la desalojan. Una parte es real, como las paredes que empujan y las puertas que se abren; el resto es animación.</p><p id=\"stop-4c\"><span class=\"part-label\">4c · Sweets Hotel</span>El tercer lugar: el Sweets Hotel, en la antigua casa del guardapuentes junto al Hortus. Representa el turismo y cómo Ámsterdam da una segunda vida como vivienda a edificios vacíos. Política, estudiantes y turistas, todos tirando de una misma ciudad.</p>",
-      "title": "Vidas de sombra"
+      "title": "Vidas de sombra 1",
+      "body": "<p>Vidas de sombra es un tríptico: una sola historia, mostrada en tres lugares del recorrido.</p><p><span class=\"part-label\">Ayuntamiento</span>El primero de tres lugares donde se muestra la lucha por el espacio en Ámsterdam detrás de las fachadas. En el Ayuntamiento trata de lo que hace el gobierno ante la crisis de la vivienda. Un director de teatro, un arquitecto y un artista de medios construyeron un decorado y lo filmaron en cinco días. Los alquileres aquí rondan a menudo los 2.500 € al mes. Algunos de ustedes ya lo saben.</p>"
     },
     "unbound": {
       "body": "<p>La Stopera: ayuntamiento y ópera en un solo edificio. Cuando se construyó, los amsterdameses protestaron bajo el lema «Stop de Opera», de ahí el nombre. A bastante gente también le parece un poco feo. Mario Carrillo, de México, llena esos rectángulos vacíos con color fluido, hecho con código. Agradable de mirar. A veces algo inquietante. Es a propósito.</p>",
@@ -83,6 +83,14 @@
     "liquid-reveries": {
       "body": "<p>Parece una mancha de petróleo en el NEMO. Es jabón. Nicky Assmann estira películas de jabón hacia arriba y deja que la luz haga el resto: lento, turbulento, un poco como el tiempo últimamente. La fachada de cobre del NEMO también cambia, volviéndose verde poco a poco por oxidación. Dos cosas moldeadas por la naturaleza, en calendarios bastante distintos. Gracias por navegar conmigo esta noche.</p>",
       "title": "Ensoñaciones líquidas"
+    },
+    "schaduwlevens-2": {
+      "title": "Vidas de sombra 2",
+      "body": "<p><span class=\"part-label\">Weesperflat</span>El segundo lugar: el Weesperflat, con unas 250 viviendas para estudiantes. Trata de los estudiantes y del mercado de estudiantes internacionales. La gente cocina en una caja de zapatos y la desalojan. Una parte es real, como las paredes que empujan y las puertas que se abren; el resto es animación.</p>"
+    },
+    "schaduwlevens-3": {
+      "title": "Vidas de sombra 3",
+      "body": "<p><span class=\"part-label\">Sweets Hotel</span>El tercer lugar: el Sweets Hotel, en la antigua casa del guardapuentes junto al Hortus. Representa el turismo y cómo Ámsterdam da una segunda vida como vivienda a edificios vacíos. Política, estudiantes y turistas, todos tirando de una misma ciudad.</p>"
     }
   }
 }

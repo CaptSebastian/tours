@@ -108,7 +108,7 @@ const offlineUrls = [
       <p class="jump-title">{t(lang, 'tour.jumpTitle')}</p>
       <ol class="jump-grid">
         {stops.map((s) => (
-          <li><a href={`#stop-${s.number}`} title={s.title}>{s.number}</a></li>
+          <li><a href={`#${s.anchor ?? `stop-${s.number}`}`} title={s.title}>{s.label ?? s.number}</a></li>
         ))}
         <li class="jump-end"><a href="#end">♥</a></li>
       </ol>

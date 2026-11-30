@@ -1,7 +1,7 @@
 ---
 import type { Stop } from '../lib/content';
 type Props = Stop & { lang?: string };
-const { number, title, images = [], caption, video, body, photoCredit, originalTitle, artist, country = [], lang = 'en' } = Astro.props;
+const { number, label, anchor, title, images = [], caption, video, body, photoCredit, originalTitle, artist, country = [], lang = 'en' } = Astro.props;
 // Landnaam in de taal van de gast (Intl kent alle talen van de site).
 const countries = country.map((c) => {
   try { return new Intl.DisplayNames([lang], { type: 'region' }).of(c) ?? c; } catch { return c; }
@@ -9,7 +9,7 @@ const countries = country.map((c) => {
 const meta = [originalTitle ?? title, artist, [...new Set(countries)].join(' · ')].filter(Boolean).join(' · ');
 import { t } from '../i18n/ui';
 ---
-<article class="stop" id={`stop-${number}`}>
+<article class:list={['stop', { 'no-media': images.length === 0 }]} id={anchor ?? `stop-${number}`}>
   {images.length > 0 && (
     <div class:list={['stop-media', { 'two-images': images.length > 1 }]}>
       {images.map((src, i) => (
@@ -23,7 +23,7 @@ import { t } from '../i18n/ui';
   )}
   <div class="stop-text">
     <h2>
-      <span class="stop-number">{number}</span>
+      <span class="stop-number">{label ?? number}</span>
       <button type="button" class="listen" hidden data-listen={t(lang, 'stop.listen')} data-stop={t(lang, 'stop.stopListen')} data-lang={lang} aria-label={t(lang, 'stop.listen')} title={t(lang, 'stop.listen')}>
         <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
         <svg class="ic-stop" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg>

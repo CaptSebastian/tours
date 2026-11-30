@@ -10,7 +10,7 @@ const points = data
       const v = data.points[s.number];
       // Eén punt, of een lijst punten (4a, 4b, 4c) die allemaal bij dezelfde stop horen.
       return Array.isArray(v[0])
-        ? v.map((p: number[], i: number) => ({ n: s.number, l: `${s.number}${'abcdefgh'[i]}`, t: s.title, p }))
+        ? v.map((p: number[], i: number) => ({ n: s.number, l: `${s.number}${'abcdefgh'[i]}`, t: s.title.replace(/\d+$/, String(i + 1)), p }))
         : [{ n: s.number, l: String(s.number), t: s.title, p: v }];
     })
   : [];

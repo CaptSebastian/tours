@@ -64,7 +64,7 @@
     {
       "id": "schaduwlevens",
       "number": 4,
-      "title": "Schaduwlevens (Shadow Lives)",
+      "title": "Shadow Lives 1",
       "images": [
         "/images/alf-15/schaduwlevens.webp"
       ],
@@ -76,7 +76,9 @@
         "text": "© Amsterdam Light Festival",
         "url": "https://amsterdamlightfestival.com/en"
       },
-      "body": "<p>Schaduwlevens (Shadow Lives) is a triptych: one story, shown at three locations along the route.</p><p id=\"stop-4a\"><span class=\"part-label\">4a · City Hall</span>The first of three places where Amsterdam's fight for space is shown behind the facades. On the City Hall, it's about what government does about the housing crisis. A theatre maker, an architect and a media artist built a set and filmed it in five days. Rents here are often around €2,500 a month. Some of you will know that already.</p><p id=\"stop-4b\"><span class=\"part-label\">4b · Weesperflat</span>The second place: the Weesperflat, with about 250 student homes. It's about students and the international student market. People cook in a shoebox and get evicted. Some of it is real, like the walls that push and the doors that open, and the rest is animation.</p><p id=\"stop-4c\"><span class=\"part-label\">4c · Sweets Hotel</span>The third place: the Sweets Hotel, in the old bridge keeper's house by the Hortus. It stands for tourism, and for how Amsterdam gives empty buildings a second life as homes. Politics, students and tourists, all pulling at one city.</p>"
+      "body": "<p>Schaduwlevens (Shadow Lives) is a triptych: one story, shown at three locations along the route.</p><p><span class=\"part-label\">City Hall</span>The first of three places where Amsterdam's fight for space is shown behind the facades. On the City Hall, it's about what government does about the housing crisis. A theatre maker, an architect and a media artist built a set and filmed it in five days. Rents here are often around €2,500 a month. Some of you will know that already.</p>",
+      "originalTitle": "Schaduwlevens",
+      "label": "4a"
     },
     {
       "id": "unbound",
@@ -181,6 +183,19 @@
       "body": "<p>A billboard. What it's selling is less obvious. Meeus van Dis used to squat empty offices in Amsterdam, and built this from office ceiling lights, now in colour. He also made installations for clubs that started in empty buildings, like De School and Trouw. The message: use vacant buildings. Squat, live, dance. Possibly in that order.</p>"
     },
     {
+      "id": "schaduwlevens-2",
+      "number": 4.2,
+      "title": "Shadow Lives 2",
+      "artist": "Thomas Maas, Coen van Bergeijk & René te Riele",
+      "country": [
+        "NL"
+      ],
+      "body": "<p><span class=\"part-label\">Weesperflat</span>The second place: the Weesperflat, with about 250 student homes. It's about students and the international student market. People cook in a shoebox and get evicted. Some of it is real, like the walls that push and the doors that open, and the rest is animation.</p>",
+      "label": "4b",
+      "anchor": "stop-4b",
+      "originalTitle": "Schaduwlevens"
+    },
+    {
       "id": "fluid-boundaries",
       "number": 11,
       "title": "Fluid Boundaries",
@@ -230,6 +245,19 @@
         "url": "https://amsterdamlightfestival.com/en"
       },
       "body": "<p>Bookcases full of white pages that glow. For the 50th anniversary of the Reinwardt Academy, students collected stories from alumni and neighbours. It's waterproof stone paper, and you can write on it with an ordinary pen. About 30% was filled at the start. The stories are the artwork. Someone here may well add one.</p>"
+    },
+    {
+      "id": "schaduwlevens-3",
+      "number": 4.3,
+      "title": "Shadow Lives 3",
+      "artist": "Thomas Maas, Coen van Bergeijk & René te Riele",
+      "country": [
+        "NL"
+      ],
+      "body": "<p><span class=\"part-label\">Sweets Hotel</span>The third place: the Sweets Hotel, in the old bridge keeper's house by the Hortus. It stands for tourism, and for how Amsterdam gives empty buildings a second life as homes. Politics, students and tourists, all pulling at one city.</p>",
+      "label": "4c",
+      "anchor": "stop-4c",
+      "originalTitle": "Schaduwlevens"
     },
     {
       "id": "het-ei",

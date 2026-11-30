@@ -21,8 +21,8 @@
       "title": "Gefragmenteerde uitzending"
     },
     "schaduwlevens": {
-      "body": "<p>Schaduwlevens is een drieluik: één verhaal, getoond op drie plekken langs de route.</p><p id=\"stop-4a\"><span class=\"part-label\">4a · Stadhuis</span>De eerste van drie plekken waar de strijd om ruimte in Amsterdam achter de gevels wordt getoond. Op het Stadhuis gaat het over wat de overheid doet aan de woningcrisis. Een theatermaker, een architect en een mediakunstenaar bouwden een decor en filmden het in vijf dagen. Huren liggen hier vaak rond €2.500 per maand. Sommigen van jullie weten dat al.</p><p id=\"stop-4b\"><span class=\"part-label\">4b · Weesperflat</span>De tweede plek: de Weesperflat, met zo'n 250 studentenwoningen. Het gaat over studenten en de internationale studentenmarkt. Mensen koken in een schoenendoos en worden uit hun huis gezet. Een deel is echt, zoals de muren die duwen en de deuren die opengaan, de rest is animatie.</p><p id=\"stop-4c\"><span class=\"part-label\">4c · Sweets Hotel</span>De derde plek: het Sweets Hotel, in het oude brugwachtershuis bij de Hortus. Het staat voor toerisme, en voor hoe Amsterdam lege gebouwen een tweede leven geeft als woning. Politiek, studenten en toeristen, allemaal trekken ze aan dezelfde stad.</p>",
-      "title": "Schaduwlevens"
+      "title": "Schaduwlevens 1",
+      "body": "<p>Schaduwlevens is een drieluik: één verhaal, getoond op drie plekken langs de route.</p><p><span class=\"part-label\">Stadhuis</span>De eerste van drie plekken waar de strijd om ruimte in Amsterdam achter de gevels wordt getoond. Op het Stadhuis gaat het over wat de overheid doet aan de woningcrisis. Een theatermaker, een architect en een mediakunstenaar bouwden een decor en filmden het in vijf dagen. Huren liggen hier vaak rond €2.500 per maand. Sommigen van jullie weten dat al.</p>"
     },
     "unbound": {
       "body": "<p>De Stopera: stadhuis en opera in één gebouw. Toen het werd gebouwd protesteerden Amsterdammers onder de leus 'Stop de Opera', vandaar de naam. Nogal wat mensen vinden het ook een beetje lelijk. Mario Carrillo, uit Mexico, vult die lege rechthoeken met stromende kleur, gemaakt met code. Prettig om naar te kijken. Af en toe licht verontrustend. Dat is de bedoeling.</p>",
@@ -83,6 +83,14 @@
     "liquid-reveries": {
       "body": "<p>Het lijkt op een olievlek op NEMO. Het is zeep. Nicky Assmann trekt zeepfilms omhoog en laat het licht de rest doen: langzaam, turbulent, een beetje zoals het weer de laatste tijd. De koperen gevel van NEMO verandert ook, langzaam groen door oxidatie. Twee dingen gevormd door de natuur, op nogal verschillende tijdschema's. Bedankt dat je vanavond met me meevoer.</p>",
       "title": "Vloeibare dromerijen"
+    },
+    "schaduwlevens-2": {
+      "title": "Schaduwlevens 2",
+      "body": "<p><span class=\"part-label\">Weesperflat</span>De tweede plek: de Weesperflat, met zo'n 250 studentenwoningen. Het gaat over studenten en de internationale studentenmarkt. Mensen koken in een schoenendoos en worden uit hun huis gezet. Een deel is echt, zoals de muren die duwen en de deuren die opengaan, de rest is animatie.</p>"
+    },
+    "schaduwlevens-3": {
+      "title": "Schaduwlevens 3",
+      "body": "<p><span class=\"part-label\">Sweets Hotel</span>De derde plek: het Sweets Hotel, in het oude brugwachtershuis bij de Hortus. Het staat voor toerisme, en voor hoe Amsterdam lege gebouwen een tweede leven geeft als woning. Politiek, studenten en toeristen, allemaal trekken ze aan dezelfde stad.</p>"
     }
   }
 }
