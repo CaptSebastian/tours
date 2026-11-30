@@ -12,6 +12,7 @@ const points = data
 <div class="map tour-map" aria-label={label} data-locate={t(lang, 'map.locate')} data-locate-error={t(lang, 'map.locateError')} data-locate-denied={t(lang, 'map.locateDenied')} data-near={t(lang, 'map.near')} data-route={JSON.stringify(data?.route ?? [])} data-points={JSON.stringify(points)}>
     <div class="tour-map-canvas"></div>
   </div>
+  <p class="muted small map-hint">{t(lang, 'map.hint')}</p>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
   <script is:inline src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script is:inline>
