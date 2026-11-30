@@ -1,0 +1,280 @@
+{
+  "title": "Amsterdam Light Festival Tour",
+  "menuTitle": "Amsterdam Light Festival #15",
+  "order": 1,
+  "intro": "<p>Welcome to the Amsterdam Light Festival tour! Edition 15 runs from 26 November 2026 to 17 January 2027, every day from 4:30 to 11 PM. There is no theme this year: the organisers let the artists get on with it, which explains the cheeky, the political and the slightly fruity. You’ll be able to read along with the guide as we cruise — in your own language. For more about the festival, visit <a href=\"https://amsterdamlightfestival.com/en\" target=\"_blank\" rel=\"noopener\">their website</a>. Cheers, Sebastian</p>",
+  "credit": "Images and artwork information © Amsterdam Light Festival",
+  "card": {
+    "title": "Amsterdam Light Festival Cruise",
+    "text": "Enjoy the Amsterdam Light Festival tour even if you don’t speak English! Select your preferred language from the menu.",
+    "image": "/images/alf-15/tightrope-walkers-of-the-present.webp"
+  },
+  "stops": [
+    {
+      "id": "little-light-big-hope",
+      "number": 1,
+      "title": "Little Light, Big Hope",
+      "images": [
+        "/images/alf-15/little-light-big-hope.webp"
+      ],
+      "caption": "Neil Flory (AU) & Salvatore Gullifa (AU)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>See that circle? It's rather dim at the moment, which is intentional. Each time someone presses the big red button, right of the Kikkerbilsluis, a pulse of light travels to the circle and it gets slightly brighter. Six metres wide, 3,000 LEDs. <em>Pressing it is, as far as I know, the cheapest way to improve the world.</em></p>"
+    },
+    {
+      "id": "we-are-here-coz-you-were-there",
+      "number": 2,
+      "title": "we are here coz you were there",
+      "images": [
+        "/images/alf-15/we-are-here-coz-you-were-there.webp"
+      ],
+      "caption": "Chila Kumari Burman (GB)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>The Montelbaanstoren has been turned into an ice cream, which I think is a fair assessment. Chila Kumari Burman's father, a magician from India, couldn't find work in England, so he bought an ice-cream van. She drew in the back as a child. The title says: we are here because you were there. Punjab and punk. Both true.</p>"
+    },
+    {
+      "id": "fragmented-transmission",
+      "number": 3,
+      "title": "Fragmented Transmission",
+      "images": [
+        "/images/alf-15/fragmented-transmission.webp"
+      ],
+      "caption": "Ivan Kalinichev (GE)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>We're about to sail under it. Scaffolding, with a cable of flickering light like the static on an old TV. Ivan Kalinichev asks whether we're any closer, now that we're more connected than ever. Data centres use a lot of energy and water, and the cloud is starting to get in the way of the sky. <em>Perhaps worth putting the phone away for a minute.</em></p>"
+    },
+    {
+      "id": "schaduwlevens",
+      "number": 4,
+      "title": "Schaduwlevens (Shadow Lives)",
+      "images": [
+        "/images/alf-15/schaduwlevens.webp"
+      ],
+      "caption": "Thomas Maas, Coen van Bergeijk & René te Riele (NL)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>The first of three places where Amsterdam's fight for space is shown behind the facades. On the City Hall, it's about what government does about the housing crisis. A theatre maker, an architect and a media artist built a set and filmed it in five days. Rents here are often around €2,500 a month. Some of you will know that already.</p><p>The second place: the Weesperflat, with about 250 student homes. It's about students and the international student market. People cook in a shoebox and get evicted. Some of it is real, like the walls that push and the doors that open, and the rest is animation.</p><p>The third place: the Sweets Hotel, in the old bridge keeper's house by the Hortus. It stands for tourism, and for how Amsterdam gives empty buildings a second life as homes. Politics, students and tourists, all pulling at one city.</p>"
+    },
+    {
+      "id": "unbound",
+      "number": 5,
+      "title": "(un)bound",
+      "images": [
+        "/images/alf-15/unbound.webp"
+      ],
+      "caption": "Mario Carrillo (MX)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>The Stopera: city hall and opera in one building. When it was built, Amsterdammers protested under 'Stop the Opera', hence the name. Quite a few people also find it a bit ugly. Mario Carrillo, from Mexico, fills those empty rectangles with flowing colour made from code. Pleasant to look at. Occasionally slightly unsettling. That's intended.</p>"
+    },
+    {
+      "id": "the-leap",
+      "number": 6,
+      "title": "The Leap",
+      "images": [
+        "/images/alf-15/the-leap.webp"
+      ],
+      "caption": "Atelier Haute Cuisine (BE)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>Would you jump? A 17-metre diving tower on a jetty over the Amstel. Think of a summer at the pool, kids doing flips, the crowd cheering. The Belgian artists suggest we could do with some courage these days, and with each other. <em>The Amstel in November is not ideal for swimming.</em></p>"
+    },
+    {
+      "id": "inversion-waterfall",
+      "number": 7,
+      "title": "Inversion Waterfall",
+      "images": [
+        "/images/alf-15/inversion-waterfall.webp"
+      ],
+      "caption": "UxU (TW)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>A waterfall going up. Eighteen metres, made of upside-down Christmas lights, by UxU from Taiwan. It stands on the Amstelsluizen for a reason: in the 17th century these locks flushed dirty water out of the city. Reversing the flow has worked here before. Whether we can manage it for nature remains an open question.</p>"
+    },
+    {
+      "id": "tightrope-walkers-of-the-present",
+      "number": 8,
+      "title": "Tightrope Walkers of the Present",
+      "images": [
+        "/images/alf-15/tightrope-walkers-of-the-present.webp"
+      ],
+      "caption": "Ángeles Nieto (ES)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>Five blue dancers balancing on walls, quay and a houseboat. Ángeles Nieto bends the aluminium wire by hand, a week per figure, and she lives in Amsterdam. Her first work with light: only one line glows, the others are lit by it. Balance between safe and not quite safe. Not unlike steering a boat.</p>"
+    },
+    {
+      "id": "less-less-less",
+      "number": 9,
+      "title": "Less Less Less",
+      "images": [
+        "/images/alf-15/less-less-less.webp"
+      ],
+      "caption": "Maarten Baas (NL)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>A heap of neon signs saying 'less, less, less', which on closer inspection mean 'more'. Temu, fast fashion, doomscrolling, AI slop. Here by the UvA it's about graduates facing jobs going to AI and loans that cost more each year. Maarten Baas also made the Schiphol clock where a man changes the hands. A joke with a bit of a sting.</p>"
+    },
+    {
+      "id": "m2-your-housing-rights",
+      "number": 10,
+      "title": "M2 / Your Housing Rights !",
+      "images": [
+        "/images/alf-15/m2-your-housing-rights.webp"
+      ],
+      "caption": "Meeus van Dis (NL)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>A billboard. What it's selling is less obvious. Meeus van Dis used to squat empty offices in Amsterdam, and built this from office ceiling lights, now in colour. He also made installations for clubs that started in empty buildings, like De School and Trouw. The message: use vacant buildings. Squat, live, dance. Possibly in that order.</p>"
+    },
+    {
+      "id": "fluid-boundaries",
+      "number": 11,
+      "title": "Fluid Boundaries",
+      "images": [
+        "/images/alf-15/fluid-boundaries.webp"
+      ],
+      "caption": "Ho Kun-Han & Chou Po-Ching (TW)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>Bubbles of light rising out of the water. The artists are interested in the border between land and water. From a boat the city does look rather different: other sounds, other speed. This is one of Amsterdam's quietest canals. On the right is the Schaduwkade, with the names of Jews taken from their homes during the occupation. A moment of quiet seems right.</p>"
+    },
+    {
+      "id": "chez-matisse",
+      "number": 12,
+      "title": "Chez Matisse",
+      "images": [
+        "/images/alf-15/chez-matisse.webp"
+      ],
+      "caption": "Tessa Verbei (NL)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>Windows and frames in Matisse's manner. More than a hundred children from the museum's talent programme made stained glass from foil, as Matisse did for his chapel in Vence. The light falls on the H'ART Museum, which has its Matisse exhibition until 14 February. What gets framed depends on where you stand. <em>The trees and lamp posts count as well.</em></p>"
+    },
+    {
+      "id": "on-blank-pages",
+      "number": 13,
+      "title": "On Blank Pages",
+      "images": [
+        "/images/alf-15/on-blank-pages.webp"
+      ],
+      "caption": "Luzinterruptus (ES)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>Bookcases full of white pages that glow. For the 50th anniversary of the Reinwardt Academy, students collected stories from alumni and neighbours. It's waterproof stone paper, and you can write on it with an ordinary pen. About 30% was filled at the start. The stories are the artwork. Someone here may well add one.</p>"
+    },
+    {
+      "id": "het-ei",
+      "number": 14,
+      "title": "Het Ei (The Egg)",
+      "images": [
+        "/images/alf-15/het-ei.webp"
+      ],
+      "caption": "Touki Delphine (NL)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>An egg made of old rear car lights, flashing in time with the music. Each light had its own character, like the car it came from. Now they cooperate, which is more than traffic usually manages. Touki Delphine, an Amsterdam collective, showed it at Amsterdam Dance Event. Technology and nature needn't be at odds.</p>"
+    },
+    {
+      "id": "invisible-vision",
+      "number": 15,
+      "title": "Invisible Vision",
+      "images": [
+        "/images/alf-15/invisible-vision.webp"
+      ],
+      "caption": "Joris Strijbos (NL)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>Three robots that look around, copy each other and show their 'thoughts' as code on their heads. Joris Strijbos is fascinated by flocks of birds, and how they move together without anyone in charge. In Edition 12 you couldn't get near them. Now you can, and they look like giraffes that have left Artis without permission. <em>Let me know if one waves.</em></p>"
+    },
+    {
+      "id": "darth-fisher",
+      "number": 16,
+      "title": "Darth Fisher",
+      "images": [
+        "/images/alf-15/darth-fisher.webp"
+      ],
+      "caption": "Frankey (NL)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>The galaxy's most feared man, taking a day off to fish. His lightsaber is a bent fishing rod. He used to hang under the Torontobrug, which looked like a Star Wars spaceship. Visitors climbed his feet for photos, and someone once tried to steal him. He's bolted down now. May the fish be with you.</p>"
+    },
+    {
+      "id": "wirwarweb",
+      "number": 17,
+      "title": "WirWarWeb",
+      "images": [
+        "/images/alf-15/wirwarweb.webp"
+      ],
+      "caption": "KITE & Sajoscha Talirz (NL)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>A network of balls built by about 1,600 Amsterdam children from groups 7 and 8, with bacteria made of recycled LEGO and K'nex. It shows the microbiome: the invisible bacteria in soil and in your stomach. The children also learn to talk visitors through the artworks. Some may well be better at it than me. I'd prefer that stayed between us.</p>"
+    },
+    {
+      "id": "light-as-air",
+      "number": 18,
+      "title": "Light as Air (Amsterdam Edition)",
+      "images": [
+        "/images/alf-15/light-as-air.webp"
+      ],
+      "caption": "Chankalun (HK)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>Smoke from a chimney, or a gust of wind. It's about clean air. Next to ARCAM are two sensors, and when two people touch them and hold hands, the work lights up. Clean air takes cooperation. The original was neon from Hong Kong, but shipping the glass wasn't very green, so this one is LED. Sensible.</p>"
+    },
+    {
+      "id": "liquid-reveries",
+      "number": 19,
+      "title": "Liquid Reveries",
+      "images": [
+        "/images/alf-15/liquid-reveries.webp"
+      ],
+      "caption": "Nicky Assmann (NL)",
+      "photoCredit": {
+        "text": "Amsterdam Light Festival · Guide Document Edition 15",
+        "url": "https://amsterdamlightfestival.com/en"
+      },
+      "body": "<p>It looks like an oil spill on NEMO. It's soap. Nicky Assmann pulls films of soap upwards and lets the light do the rest: slow, turbulent, a bit like the weather lately. NEMO's copper facade is changing too, slowly turning green. Two things shaped by nature, on rather different schedules. Thank you for sailing with me tonight.</p>"
+    }
+  ]
+}

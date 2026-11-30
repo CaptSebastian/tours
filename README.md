@@ -121,7 +121,7 @@ Talen met een eigen schrift (Russisch, Oekraïens, Chinees, Koreaans, Arabisch, 
 - **`npm run images`** draaien zolang de oude WordPress-site nog online is.
 - **Bookings-links** invullen in `src/site.ts`.
 - **Zoekmachines**: `noindex` staat aan in `src/layouts/Base.astro`. Haal weg als de site gevonden mag worden.
-- **Light Festival**: de tekst is van editie #14 (2025-2026). Bij een nieuwe editie de stops vervangen.
+- **Light Festival**: de tekst is van editie #15 (2026-2027). Bij een nieuwe editie de stops vervangen. De foto's (`public/images/alf-15/`) komen uit het gidsdocument van het festival; vervang ze door eigen foto's door het bestand met dezelfde naam te overschrijven.
 
 ## Online zetten
 
