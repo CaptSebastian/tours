@@ -7,6 +7,7 @@ const countries = country.map((c) => {
   try { return new Intl.DisplayNames([lang], { type: 'region' }).of(c) ?? c; } catch { return c; }
 });
 const meta = [title, artist, [...new Set(countries)].join(' · ')].filter(Boolean).join(' · ');
+import { t } from '../i18n/ui';
 ---
 <article class="stop" id={`stop-${number}`}>
   {images.length > 0 && (
@@ -25,6 +26,7 @@ const meta = [title, artist, [...new Set(countries)].join(' · ')].filter(Boolea
       <span class="stop-number">{number}</span>
       {title}
     </h2>
+    <button type="button" class="listen" hidden data-listen={t(lang, 'stop.listen')} data-stop={t(lang, 'stop.stopListen')} data-lang={lang}>🔊 <span>{t(lang, 'stop.listen')}</span></button>
     <div class="prose" set:html={body} />
     {artist && <p class="artwork-meta">{meta}</p>}
     {video && (

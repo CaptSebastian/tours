@@ -368,3 +368,6 @@ nav { display: flex; align-items: center; gap: .25rem; }
 .jump.is-visible, .jump[open], .jump:focus-within { opacity: 1; pointer-events: auto; }
 .tour-map { position: relative; z-index: 0; isolation: isolate; }
 .jump { z-index: 2000; }
+.listen { display: inline-flex; align-items: center; gap: .4rem; margin: 0 0 .75rem; padding: .4rem .85rem; border: 1px solid var(--line, #cfc8b8); border-radius: 999px; background: transparent; color: inherit; font: 600 .85rem/1 var(--font-body); cursor: pointer; }
+.listen[hidden] { display: none; }
+.listen.is-on { background: var(--brass); color: #1b1307; border-color: var(--brass); }

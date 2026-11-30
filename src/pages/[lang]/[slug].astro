@@ -137,6 +137,47 @@ const offlineUrls = [
     jump.addEventListener('toggle', () => { if (jump.open) clearTimeout(hideTimer); else show(); });
   }
 
+  // Voorlezen met de stem van de telefoon (Web Speech API), per stop.
+  if ('speechSynthesis' in window) {
+    const bcp: Record<string, string> = { en: 'en-GB', zh: 'zh-CN', he: 'he-IL', ja: 'ja-JP', ko: 'ko-KR', sv: 'sv-SE', el: 'el-GR', uk: 'uk-UA', hi: 'hi-IN', ar: 'ar-SA', tr: 'tr-TR', pl: 'pl-PL', pt: 'pt-PT', nl: 'nl-NL', de: 'de-DE', fr: 'fr-FR', es: 'es-ES', it: 'it-IT', ru: 'ru-RU' };
+    const buttons = [...document.querySelectorAll<HTMLButtonElement>('.listen')];
+    let active: HTMLButtonElement | null = null;
+    const reset = () => {
+      buttons.forEach((b) => { b.classList.remove('is-on'); b.querySelector('span')!.textContent = b.dataset.listen!; });
+      active = null;
+    };
+    const pickVoice = (tag: string) => {
+      const base = tag.split('-')[0].toLowerCase();
+      const voices = speechSynthesis.getVoices();
+      return voices.find((v) => v.lang.replace('_', '-').toLowerCase() === tag.toLowerCase()) || voices.find((v) => v.lang.toLowerCase().startsWith(base));
+    };
+    buttons.forEach((b) => {
+      b.hidden = false;
+      b.addEventListener('click', () => {
+        const was = active;
+        speechSynthesis.cancel();
+        reset();
+        if (was === b) return;
+        const stop = b.closest('.stop')!;
+        const title = stop.querySelector('h2')?.textContent?.replace(/\s+/g, ' ').trim() ?? '';
+        const body = stop.querySelector('.prose')?.textContent?.replace(/\s+/g, ' ').trim() ?? '';
+        const tag = bcp[b.dataset.lang ?? 'en'] ?? 'en-GB';
+        const voice = pickVoice(tag);
+        // In stukken, want sommige telefoons breken lange teksten af.
+        const parts = `${title}. ${body}`.match(/[^.!?。！？]+[.!?。！？]*/g) ?? [body];
+        active = b; b.classList.add('is-on'); b.querySelector('span')!.textContent = b.dataset.stop!;
+        parts.forEach((txt, i) => {
+          const u = new SpeechSynthesisUtterance(txt.trim());
+          u.lang = voice?.lang ?? tag; if (voice) u.voice = voice;
+          if (i === parts.length - 1) u.onend = () => { if (active === b) reset(); };
+          u.onerror = () => { if (active === b) reset(); };
+          speechSynthesis.speak(u);
+        });
+      });
+    });
+    addEventListener('pagehide', () => speechSynthesis.cancel());
+  }
+
   // 2. Scherm aan houden tijdens het meelezen (waar de browser dat ondersteunt).
   let lock: { release(): Promise<void> } | null = null;
   async function keepAwake() {
