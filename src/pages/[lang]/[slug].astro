@@ -32,7 +32,6 @@ const offlineUrls = [
       <h1>{title}</h1>
       {intro && <div class="lead prose" set:html={intro} />}
       {credit && <p class="muted small">{credit}</p>}
-      <p class="muted small">{t(lang, 'tour.stops', { n: stops.length })} · {t(lang, 'tour.listen')}</p>
       <p class="offline-badge" hidden>✓ {t(lang, 'tour.offline')}</p>
     </div>
   </section>
