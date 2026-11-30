@@ -22,16 +22,14 @@ import { t } from '../i18n/ui';
     </div>
   )}
   <div class="stop-text">
-    <div class="stop-head">
-      <h2>
-        <span class="stop-number">{number}</span>
-        {title}
-      </h2>
+    <h2>
+      <span class="stop-number">{number}</span>
       <button type="button" class="listen" hidden data-listen={t(lang, 'stop.listen')} data-stop={t(lang, 'stop.stopListen')} data-lang={lang} aria-label={t(lang, 'stop.listen')} title={t(lang, 'stop.listen')}>
         <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
         <svg class="ic-stop" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg>
       </button>
-    </div>
+      {title}
+    </h2>
     <div class="prose" set:html={body} />
     {artist && <p class="artwork-meta">{meta}</p>}
     {video && (
