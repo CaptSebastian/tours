@@ -58,9 +58,26 @@ const points = data
         function showNearest(ll) {
           let best = null, bd = Infinity;
           for (const s of points) { const d = map.distance(ll, s.p); if (d < bd) { bd = d; best = s; } }
-          if (best && bd < 250) { near.hidden = false; near.href = `#stop-${best.n}`; near.textContent = el.dataset.near.replace('{n}', best.n); }
-          else near.hidden = true;
+          if (best && bd < 250) {
+            near.hidden = false; near.href = `#stop-${best.n}`; near.textContent = el.dataset.near.replace('{n}', best.n);
+            if (best.n !== lastN) { lastN = best.n; pending = best.n; flush(); }
+          } else near.hidden = true;
         }
+        // Automatisch naar het juiste verhaal scrollen, maar nooit terwijl de duim op het scherm ligt.
+        let lastN = null, pending = null, touching = false, lastTouch = 0, timer;
+        function flush() {
+          clearTimeout(timer);
+          if (pending == null) return;
+          const wait = touching ? 800 : Math.max(0, 1500 - (Date.now() - lastTouch));
+          if (touching || wait > 0) { timer = setTimeout(flush, wait || 300); return; }
+          const target = document.getElementById(`stop-${pending}`);
+          pending = null;
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        addEventListener('touchstart', () => { touching = true; }, { passive: true });
+        addEventListener('touchend', () => { touching = false; lastTouch = Date.now(); }, { passive: true });
+        addEventListener('touchcancel', () => { touching = false; lastTouch = Date.now(); }, { passive: true });
+        addEventListener('wheel', () => { lastTouch = Date.now(); }, { passive: true });
         function show(pos) {
           const ll = [pos.coords.latitude, pos.coords.longitude];
           showNearest(ll);
