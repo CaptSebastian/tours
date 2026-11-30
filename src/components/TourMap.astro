@@ -6,7 +6,13 @@ const { slug, lang, label, stops } = Astro.props;
 const all = import.meta.glob('../data/maps/*.json', { eager: true }) as Record<string, any>;
 const data = all[`../data/maps/${slug}.json`]?.default;
 const points = data
-  ? stops.filter((s) => data.points[s.number]).map((s) => ({ n: s.number, t: s.title, p: data.points[s.number] }))
+  ? stops.filter((s) => data.points[s.number]).flatMap((s) => {
+      const v = data.points[s.number];
+      // Eén punt, of een lijst punten (4a, 4b, 4c) die allemaal bij dezelfde stop horen.
+      return Array.isArray(v[0])
+        ? v.map((p: number[], i: number) => ({ n: s.number, l: `${s.number}${'abcdefgh'[i]}`, t: s.title, p }))
+        : [{ n: s.number, l: String(s.number), t: s.title, p: v }];
+    })
   : [];
 ---
 <div class="map tour-map" aria-label={label} data-locate={t(lang, 'map.locate')} data-locate-error={t(lang, 'map.locateError')} data-locate-denied={t(lang, 'map.locateDenied')} data-near={t(lang, 'map.near')} data-route={JSON.stringify(data?.route ?? [])} data-points={JSON.stringify(points)}>
@@ -29,8 +35,8 @@ const points = data
       if (route.length) L.polyline(route, { color: '#ffffff', weight: 8, opacity: .9, lineJoin: 'round', lineCap: 'round' }).addTo(map);
       const line = route.length ? L.polyline(route, { color: '#17405c', weight: 4, opacity: .9, lineJoin: 'round', lineCap: 'round' }).addTo(map) : null;
       for (const s of points) {
-        const icon = L.divIcon({ className: 'map-num', html: `<span>${s.n}</span>`, iconSize: [30, 30], iconAnchor: [15, 15] });
-        L.marker(s.p, { icon, title: `${s.n}. ${s.t}`, keyboard: true }).addTo(map)
+        const icon = L.divIcon({ className: 'map-num', html: `<span>${s.l}</span>`, iconSize: [30, 30], iconAnchor: [15, 15] });
+        L.marker(s.p, { icon, title: `${s.l}. ${s.t}`, keyboard: true }).addTo(map)
           .on('click', () => { location.hash = `stop-${s.n}`; });
       }
       map.fitBounds(line ? line.getBounds() : L.latLngBounds(points.map((s) => s.p)), { padding: [28, 28] });

@@ -1,5 +1,5 @@
 {
- "_note": "Locaties overgenomen uit Sebastians Google My Maps (Captain Sebastian Canal Cruise). Geen routelijn getekend. Pas je de punten aan, stuur dan een nieuwe KMZ naar Claude.",
+ "_note": "Locaties overgenomen uit Sebastians Google My Maps (CaptSeb ALF15). Stop 4 heeft drie punten (4a, 4b, 4c); een lijst van punten hoort bij \u00e9\u00e9n stop. Geen routelijn getekend. Stuur een nieuwe KMZ als je punten aanpast.",
  "points": {
   "1": [
    52.37315,
@@ -12,10 +12,6 @@
   "3": [
    52.370173,
    4.901963
-  ],
-  "4": [
-   52.367984,
-   4.89888
   ],
   "5": [
    52.367016,
@@ -42,8 +38,8 @@
    4.908654
   ],
   "11": [
-   52.365152,
-   4.904686
+   52.365126,
+   4.904192
   ],
   "12": [
    52.365936,
@@ -76,6 +72,20 @@
   "19": [
    52.37531,
    4.911443
+  ],
+  "4": [
+   [
+    52.367984,
+    4.89888
+   ],
+   [
+    52.365528,
+    4.905745
+   ],
+   [
+    52.366311,
+    4.904463
+   ]
   ]
  },
  "route": []
