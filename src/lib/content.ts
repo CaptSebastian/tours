@@ -16,6 +16,7 @@ export interface Stop {
   video?: string;
   body: string;
   /** Kunstenaar(s) en land(en) van herkomst (ISO-landcodes), klein onder de tekst */
+  originalTitle?: string;
   artist?: string;
   country?: string[];
   /** Bronvermelding voor rechtenvrije foto's (Wikimedia Commons) */
@@ -77,7 +78,7 @@ export function getTour(slug: string, lang: string): Tour {
     intro: tr?.intro ?? base.intro,
     credit: tr?.credit ?? base.credit,
     card: { ...base.card, ...tr?.card },
-    stops: base.stops.map((s) => ({ ...s, ...tr?.stops?.[s.id] })),
+    stops: base.stops.map((s) => ({ ...s, originalTitle: s.title, ...tr?.stops?.[s.id] })),
     fallback: missing,
   };
 }

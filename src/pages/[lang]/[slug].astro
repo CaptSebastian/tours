@@ -159,7 +159,9 @@ const offlineUrls = [
         reset();
         if (was === b) return;
         const stop = b.closest('.stop')!;
-        const title = stop.querySelector('h2')?.textContent?.replace(/\s+/g, ' ').trim() ?? '';
+        const h = stop.querySelector('h2')?.cloneNode(true) as HTMLElement | undefined;
+        h?.querySelector('.stop-number')?.remove();
+        const title = h?.textContent?.replace(/\s+/g, ' ').trim() ?? '';
         const body = stop.querySelector('.prose')?.textContent?.replace(/\s+/g, ' ').trim() ?? '';
         const tag = bcp[b.dataset.lang ?? 'en'] ?? 'en-GB';
         const voice = pickVoice(tag);

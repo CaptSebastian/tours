@@ -9,61 +9,80 @@
   },
   "stops": {
     "little-light-big-hope": {
-      "body": "<p>¿Ven ese círculo? Ahora mismo está bastante apagado, y es a propósito. Cada vez que alguien pulsa el gran botón rojo, a la derecha del Kikkerbilsluis, un pulso de luz viaja hasta el círculo y este se vuelve un poco más brillante. Seis metros de ancho, 3.000 LED. <em>Que yo sepa, pulsarlo es la forma más barata de mejorar el mundo.</em></p>"
+      "body": "<p>¿Ven ese círculo? Ahora mismo está bastante apagado, y es a propósito. Cada vez que alguien pulsa el gran botón rojo, a la derecha del Kikkerbilsluis, un pulso de luz viaja hasta el círculo y este se vuelve un poco más brillante. Seis metros de ancho, 3.000 LED. <em>Que yo sepa, pulsarlo es la forma más barata de mejorar el mundo.</em></p>",
+      "title": "Poca luz, gran esperanza"
     },
     "we-are-here-coz-you-were-there": {
-      "body": "<p>La Montelbaanstoren se ha convertido en un helado, lo cual me parece una descripción justa. El padre de Chila Kumari Burman, un mago de la India, no encontró trabajo en Inglaterra, así que compró una furgoneta de helados. Ella dibujaba atrás de niña. El título dice: estamos aquí porque ustedes estuvieron allí. Punjab y punk. Ambos son verdad.</p>"
+      "body": "<p>La Montelbaanstoren se ha convertido en un helado, lo cual me parece una descripción justa. El padre de Chila Kumari Burman, un mago de la India, no encontró trabajo en Inglaterra, así que compró una furgoneta de helados. Ella dibujaba atrás de niña. El título dice: estamos aquí porque ustedes estuvieron allí. Punjab y punk. Ambos son verdad.</p>",
+      "title": "estamos aquí porque ustedes estuvieron allí"
     },
     "fragmented-transmission": {
-      "body": "<p>Vamos a pasar justo por debajo. Un andamio con un cable de luz parpadeante, como la nieve de un televisor antiguo. Ivan Kalinichev se pregunta si estamos más cerca, ahora que estamos más conectados que nunca. Los centros de datos consumen mucha energía y agua, y la nube empieza a taparnos el cielo. <em>Quizá convenga guardar el móvil un minuto.</em></p>"
+      "body": "<p>Vamos a pasar justo por debajo. Un andamio con un cable de luz parpadeante, como la nieve de un televisor antiguo. Ivan Kalinichev se pregunta si estamos más cerca, ahora que estamos más conectados que nunca. Los centros de datos consumen mucha energía y agua, y la nube empieza a taparnos el cielo. <em>Quizá convenga guardar el móvil un minuto.</em></p>",
+      "title": "Transmisión fragmentada"
     },
     "schaduwlevens": {
-      "body": "<p>El primero de tres lugares donde se muestra la lucha por el espacio en Ámsterdam detrás de las fachadas. En el Ayuntamiento trata de lo que hace el gobierno ante la crisis de la vivienda. Un director de teatro, un arquitecto y un artista de medios construyeron un decorado y lo filmaron en cinco días. Los alquileres aquí rondan a menudo los 2.500 € al mes. Algunos de ustedes ya lo saben.</p><p>El segundo lugar: el Weesperflat, con unas 250 viviendas para estudiantes. Trata de los estudiantes y del mercado de estudiantes internacionales. La gente cocina en una caja de zapatos y la desalojan. Una parte es real, como las paredes que empujan y las puertas que se abren; el resto es animación.</p><p>El tercer lugar: el Sweets Hotel, en la antigua casa del guardapuentes junto al Hortus. Representa el turismo y cómo Ámsterdam da una segunda vida como vivienda a edificios vacíos. Política, estudiantes y turistas, todos tirando de una misma ciudad.</p>"
+      "body": "<p>El primero de tres lugares donde se muestra la lucha por el espacio en Ámsterdam detrás de las fachadas. En el Ayuntamiento trata de lo que hace el gobierno ante la crisis de la vivienda. Un director de teatro, un arquitecto y un artista de medios construyeron un decorado y lo filmaron en cinco días. Los alquileres aquí rondan a menudo los 2.500 € al mes. Algunos de ustedes ya lo saben.</p><p>El segundo lugar: el Weesperflat, con unas 250 viviendas para estudiantes. Trata de los estudiantes y del mercado de estudiantes internacionales. La gente cocina en una caja de zapatos y la desalojan. Una parte es real, como las paredes que empujan y las puertas que se abren; el resto es animación.</p><p>El tercer lugar: el Sweets Hotel, en la antigua casa del guardapuentes junto al Hortus. Representa el turismo y cómo Ámsterdam da una segunda vida como vivienda a edificios vacíos. Política, estudiantes y turistas, todos tirando de una misma ciudad.</p>",
+      "title": "Vidas de sombra"
     },
     "unbound": {
-      "body": "<p>La Stopera: ayuntamiento y ópera en un solo edificio. Cuando se construyó, los amsterdameses protestaron bajo el lema «Stop de Opera», de ahí el nombre. A bastante gente también le parece un poco feo. Mario Carrillo, de México, llena esos rectángulos vacíos con color fluido, hecho con código. Agradable de mirar. A veces algo inquietante. Es a propósito.</p>"
+      "body": "<p>La Stopera: ayuntamiento y ópera en un solo edificio. Cuando se construyó, los amsterdameses protestaron bajo el lema «Stop de Opera», de ahí el nombre. A bastante gente también le parece un poco feo. Mario Carrillo, de México, llena esos rectángulos vacíos con color fluido, hecho con código. Agradable de mirar. A veces algo inquietante. Es a propósito.</p>",
+      "title": "(des)atado"
     },
     "the-leap": {
-      "body": "<p>¿Saltarían? Una torre de saltos de 17 metros en un embarcadero sobre el Amstel. Piensen en un verano en la piscina, niños haciendo volteretas, el público aplaudiendo. Los artistas belgas sugieren que nos vendría bien algo de valor estos días, y de unos a otros. <em>El Amstel en noviembre no es ideal para nadar.</em></p>"
+      "body": "<p>¿Saltarían? Una torre de saltos de 17 metros en un embarcadero sobre el Amstel. Piensen en un verano en la piscina, niños haciendo volteretas, el público aplaudiendo. Los artistas belgas sugieren que nos vendría bien algo de valor estos días, y de unos a otros. <em>El Amstel en noviembre no es ideal para nadar.</em></p>",
+      "title": "El salto"
     },
     "inversion-waterfall": {
-      "body": "<p>Una cascada que sube. Dieciocho metros, hecha de luces de Navidad al revés, por UxU de Taiwán. No es casualidad que esté en las Amstelsluizen: en el siglo XVII estas esclusas expulsaban el agua sucia de la ciudad. Invertir la corriente ya funcionó aquí una vez. Si lo lograremos para la naturaleza sigue siendo una pregunta abierta.</p>"
+      "body": "<p>Una cascada que sube. Dieciocho metros, hecha de luces de Navidad al revés, por UxU de Taiwán. No es casualidad que esté en las Amstelsluizen: en el siglo XVII estas esclusas expulsaban el agua sucia de la ciudad. Invertir la corriente ya funcionó aquí una vez. Si lo lograremos para la naturaleza sigue siendo una pregunta abierta.</p>",
+      "title": "Cascada invertida"
     },
     "tightrope-walkers-of-the-present": {
-      "body": "<p>Cinco bailarines azules en equilibrio sobre muros, el muelle y una casa flotante. Ángeles Nieto dobla el alambre de aluminio a mano, una semana por figura, y vive en Ámsterdam. Su primera obra con luz: solo una línea brilla y las demás se iluminan con ella. Equilibrio entre seguro y no del todo seguro. Algo parecido a manejar un barco.</p>"
+      "body": "<p>Cinco bailarines azules en equilibrio sobre muros, el muelle y una casa flotante. Ángeles Nieto dobla el alambre de aluminio a mano, una semana por figura, y vive en Ámsterdam. Su primera obra con luz: solo una línea brilla y las demás se iluminan con ella. Equilibrio entre seguro y no del todo seguro. Algo parecido a manejar un barco.</p>",
+      "title": "Equilibristas del presente"
     },
     "less-less-less": {
-      "body": "<p>Un montón de letreros de neón que dicen «less, less, less», lo que, mirándolo bien, significa «más». Temu, moda rápida, doomscrolling, basura de IA. Aquí, junto a la UvA, trata de los graduados cuyos empleos se llevan las IA y cuyos préstamos cuestan más cada año. Maarten Baas también hizo el reloj de Schiphol donde un hombre mueve las agujas. Un chiste con algo de aguijón.</p>"
+      "body": "<p>Un montón de letreros de neón que dicen «less, less, less», lo que, mirándolo bien, significa «más». Temu, moda rápida, doomscrolling, basura de IA. Aquí, junto a la UvA, trata de los graduados cuyos empleos se llevan las IA y cuyos préstamos cuestan más cada año. Maarten Baas también hizo el reloj de Schiphol donde un hombre mueve las agujas. Un chiste con algo de aguijón.</p>",
+      "title": "Menos menos menos"
     },
     "m2-your-housing-rights": {
-      "body": "<p>Una valla publicitaria. Lo que vende es menos obvio. Meeus van Dis okupaba antes oficinas vacías en Ámsterdam y construyó esto con lámparas de techo de oficina, ahora en color. También hizo instalaciones para clubes que empezaron en edificios vacíos, como De School y Trouw. El mensaje: usen los edificios vacíos. Okupa, vive, baila. Posiblemente en ese orden.</p>"
+      "body": "<p>Una valla publicitaria. Lo que vende es menos obvio. Meeus van Dis okupaba antes oficinas vacías en Ámsterdam y construyó esto con lámparas de techo de oficina, ahora en color. También hizo instalaciones para clubes que empezaron en edificios vacíos, como De School y Trouw. El mensaje: usen los edificios vacíos. Okupa, vive, baila. Posiblemente en ese orden.</p>",
+      "title": "M2 / Tu derecho a la vivienda !"
     },
     "fluid-boundaries": {
-      "body": "<p>Burbujas de luz que suben del agua. A los artistas les interesa la frontera entre la tierra y el agua. Desde un barco la ciudad sí parece distinta: otros sonidos, otro ritmo. Este es uno de los canales más tranquilos de Ámsterdam. A la derecha está el Schaduwkade, con los nombres de los judíos sacados de sus casas durante la ocupación. Un momento de silencio parece adecuado.</p>"
+      "body": "<p>Burbujas de luz que suben del agua. A los artistas les interesa la frontera entre la tierra y el agua. Desde un barco la ciudad sí parece distinta: otros sonidos, otro ritmo. Este es uno de los canales más tranquilos de Ámsterdam. A la derecha está el Schaduwkade, con los nombres de los judíos sacados de sus casas durante la ocupación. Un momento de silencio parece adecuado.</p>",
+      "title": "Fronteras fluidas"
     },
     "chez-matisse": {
-      "body": "<p>Ventanas y marcos al estilo de Matisse. Más de cien niños del programa de talentos del museo hicieron vidrieras con lámina, como Matisse para su capilla de Vence. La luz cae sobre el H'ART Museum, que presenta su exposición de Matisse hasta el 14 de febrero. Lo que queda enmarcado depende de dónde se esté. <em>Los árboles y las farolas también cuentan.</em></p>"
+      "body": "<p>Ventanas y marcos al estilo de Matisse. Más de cien niños del programa de talentos del museo hicieron vidrieras con lámina, como Matisse para su capilla de Vence. La luz cae sobre el H'ART Museum, que presenta su exposición de Matisse hasta el 14 de febrero. Lo que queda enmarcado depende de dónde se esté. <em>Los árboles y las farolas también cuentan.</em></p>",
+      "title": "Chez Matisse"
     },
     "on-blank-pages": {
-      "body": "<p>Estanterías llenas de páginas blancas que brillan. Para el 50.º aniversario de la Reinwardt Academie, los estudiantes recogieron historias de antiguos alumnos y vecinos. Es papel de piedra resistente al agua y se puede escribir en él con un bolígrafo normal. Al principio estaba lleno un 30 %. Las historias son la obra. Quizá alguien aquí añada una.</p>"
+      "body": "<p>Estanterías llenas de páginas blancas que brillan. Para el 50.º aniversario de la Reinwardt Academie, los estudiantes recogieron historias de antiguos alumnos y vecinos. Es papel de piedra resistente al agua y se puede escribir en él con un bolígrafo normal. Al principio estaba lleno un 30 %. Las historias son la obra. Quizá alguien aquí añada una.</p>",
+      "title": "En páginas en blanco"
     },
     "het-ei": {
-      "body": "<p>Un huevo hecho de viejos faros traseros de coche, que parpadea al ritmo de la música. Cada luz tenía su propio carácter, como el coche del que vino. Ahora cooperan, algo que el tráfico rara vez consigue. Touki Delphine, un colectivo de Ámsterdam, lo mostró en el Amsterdam Dance Event. La tecnología y la naturaleza no tienen por qué estar reñidas.</p>"
+      "body": "<p>Un huevo hecho de viejos faros traseros de coche, que parpadea al ritmo de la música. Cada luz tenía su propio carácter, como el coche del que vino. Ahora cooperan, algo que el tráfico rara vez consigue. Touki Delphine, un colectivo de Ámsterdam, lo mostró en el Amsterdam Dance Event. La tecnología y la naturaleza no tienen por qué estar reñidas.</p>",
+      "title": "El huevo"
     },
     "invisible-vision": {
-      "body": "<p>Tres robots que miran a su alrededor, se copian entre sí y muestran sus «pensamientos» como código en la cabeza. Joris Strijbos está fascinado por las bandadas de pájaros y cómo se mueven juntos sin que nadie mande. En la edición 12 no se podía acercar uno. Ahora sí, y parecen jirafas que se han ido de Artis sin permiso. <em>Avísenme si alguno saluda.</em></p>"
+      "body": "<p>Tres robots que miran a su alrededor, se copian entre sí y muestran sus «pensamientos» como código en la cabeza. Joris Strijbos está fascinado por las bandadas de pájaros y cómo se mueven juntos sin que nadie mande. En la edición 12 no se podía acercar uno. Ahora sí, y parecen jirafas que se han ido de Artis sin permiso. <em>Avísenme si alguno saluda.</em></p>",
+      "title": "Visión invisible"
     },
     "darth-fisher": {
-      "body": "<p>El hombre más temido de la galaxia, con un día libre para pescar. Su sable láser es una caña de pescar curvada. Antes colgaba bajo el Torontobrug, que parecía una nave de Star Wars. Los visitantes se subían a sus pies para hacerse fotos y una vez alguien intentó robarlo. Ahora está atornillado. May the fish be with you.</p>"
+      "body": "<p>El hombre más temido de la galaxia, con un día libre para pescar. Su sable láser es una caña de pescar curvada. Antes colgaba bajo el Torontobrug, que parecía una nave de Star Wars. Los visitantes se subían a sus pies para hacerse fotos y una vez alguien intentó robarlo. Ahora está atornillado. May the fish be with you.</p>",
+      "title": "Darth Fisher"
     },
     "wirwarweb": {
-      "body": "<p>Una red de bolas construida por unos 1.600 niños de Ámsterdam de los grupos 7 y 8, con bacterias hechas de LEGO y K'nex reciclados. Muestra el microbioma: las bacterias invisibles del suelo y del estómago. Los niños también aprenden a guiar a los visitantes por las obras. Algunos quizá lo hagan mejor que yo. Preferiría que quedara entre nosotros.</p>"
+      "body": "<p>Una red de bolas construida por unos 1.600 niños de Ámsterdam de los grupos 7 y 8, con bacterias hechas de LEGO y K'nex reciclados. Muestra el microbioma: las bacterias invisibles del suelo y del estómago. Los niños también aprenden a guiar a los visitantes por las obras. Algunos quizá lo hagan mejor que yo. Preferiría que quedara entre nosotros.</p>",
+      "title": "WirWarWeb"
     },
     "light-as-air": {
-      "body": "<p>Humo de una chimenea o una ráfaga de viento. Trata del aire limpio. Junto al ARCAM hay dos sensores, y cuando dos personas los tocan y se dan la mano, la obra se ilumina. El aire limpio requiere cooperación. El original era de neón de Hong Kong, pero enviar el vidrio no era muy ecológico, así que esta es de LED. Sensato.</p>"
+      "body": "<p>Humo de una chimenea o una ráfaga de viento. Trata del aire limpio. Junto al ARCAM hay dos sensores, y cuando dos personas los tocan y se dan la mano, la obra se ilumina. El aire limpio requiere cooperación. El original era de neón de Hong Kong, pero enviar el vidrio no era muy ecológico, así que esta es de LED. Sensato.</p>",
+      "title": "Ligero como el aire"
     },
     "liquid-reveries": {
-      "body": "<p>Parece una mancha de petróleo en el NEMO. Es jabón. Nicky Assmann estira películas de jabón hacia arriba y deja que la luz haga el resto: lento, turbulento, un poco como el tiempo últimamente. La fachada de cobre del NEMO también cambia, volviéndose verde poco a poco por oxidación. Dos cosas moldeadas por la naturaleza, en calendarios bastante distintos. Gracias por navegar conmigo esta noche.</p>"
+      "body": "<p>Parece una mancha de petróleo en el NEMO. Es jabón. Nicky Assmann estira películas de jabón hacia arriba y deja que la luz haga el resto: lento, turbulento, un poco como el tiempo últimamente. La fachada de cobre del NEMO también cambia, volviéndose verde poco a poco por oxidación. Dos cosas moldeadas por la naturaleza, en calendarios bastante distintos. Gracias por navegar conmigo esta noche.</p>",
+      "title": "Ensoñaciones líquidas"
     }
   }
 }

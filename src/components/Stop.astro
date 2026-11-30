@@ -1,12 +1,12 @@
 ---
 import type { Stop } from '../lib/content';
 type Props = Stop & { lang?: string };
-const { number, title, images = [], caption, video, body, photoCredit, artist, country = [], lang = 'en' } = Astro.props;
+const { number, title, images = [], caption, video, body, photoCredit, originalTitle, artist, country = [], lang = 'en' } = Astro.props;
 // Landnaam in de taal van de gast (Intl kent alle talen van de site).
 const countries = country.map((c) => {
   try { return new Intl.DisplayNames([lang], { type: 'region' }).of(c) ?? c; } catch { return c; }
 });
-const meta = [title, artist, [...new Set(countries)].join(' · ')].filter(Boolean).join(' · ');
+const meta = [originalTitle ?? title, artist, [...new Set(countries)].join(' · ')].filter(Boolean).join(' · ');
 import { t } from '../i18n/ui';
 ---
 <article class="stop" id={`stop-${number}`}>
