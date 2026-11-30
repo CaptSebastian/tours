@@ -58,7 +58,7 @@ const points = data
         function showNearest(ll) {
           let best = null, bd = Infinity;
           for (const s of points) { const d = map.distance(ll, s.p); if (d < bd) { bd = d; best = s; } }
-          if (best && bd < 250) {
+          if (best && bd < 100) {
             near.hidden = false; near.href = `#stop-${best.n}`; near.textContent = el.dataset.near.replace('{n}', best.n);
             if (best.n !== lastN) { lastN = best.n; pending = best.n; flush(); }
           } else near.hidden = true;
