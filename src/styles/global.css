@@ -175,7 +175,7 @@ nav { display: flex; align-items: center; gap: .25rem; }
 .artwork-meta { font-size: .8rem; color: var(--muted); margin: auto 0 0; padding-top: .75rem; }
 .caption { grid-column: 1 / -1; font-size: .85rem; color: var(--muted); padding: .5rem 1.25rem 0; margin: 0; }
 .stop-text { padding: 1.25rem 1.25rem 1.5rem; display: flex; flex-direction: column; }
-.stop-text h2 { display: flex; align-items: baseline; gap: .6rem; }
+.stop-text h2 { display: flex; align-items: center; gap: .6rem; line-height: 1.2; }
 .stop-number {
   flex: none; display: inline-grid; place-items: center;
   min-width: 2.2rem; height: 2.2rem; padding: 0 .4rem; border-radius: 999px;
