@@ -16,7 +16,7 @@ const meta = [title, artist, [...new Set(countries)].join(' · ')].filter(Boolea
       ))}
       {caption && <p class="caption">{caption}</p>}
       {photoCredit && (
-        <a class="photo-credit" href={photoCredit.url} target="_blank" rel="noopener">📷 {photoCredit.text}</a>
+        <a class="photo-credit" href={photoCredit.url} target="_blank" rel="noopener">{photoCredit.text}</a>
       )}
     </div>
   )}
