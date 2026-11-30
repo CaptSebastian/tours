@@ -364,3 +364,5 @@ nav { display: flex; align-items: center; gap: .25rem; }
 .map-near[hidden] { display: none; }
 .map-locate { max-width: min(68vw, 250px); white-space: normal; line-height: 1.25; text-align: center; border-radius: 18px; }
 .map-hint { margin: .6rem 0 0; }
+.jump { opacity: 0; pointer-events: none; transition: opacity .3s ease; }
+.jump.is-visible, .jump[open], .jump:focus-within { opacity: 1; pointer-events: auto; }

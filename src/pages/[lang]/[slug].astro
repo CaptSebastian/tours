@@ -104,6 +104,18 @@ const offlineUrls = [
     if ((e.target as HTMLElement).closest('a')) jump.open = false;
   });
 
+  // Het #-knopje verschijnt zodra je scrolt en verdwijnt weer na een paar seconden stilte.
+  if (jump) {
+    let hideTimer: number;
+    const show = () => {
+      jump.classList.add('is-visible');
+      clearTimeout(hideTimer);
+      hideTimer = window.setTimeout(() => { if (!jump.open) jump.classList.remove('is-visible'); }, 2500);
+    };
+    addEventListener('scroll', show, { passive: true });
+    jump.addEventListener('toggle', () => { if (jump.open) clearTimeout(hideTimer); else show(); });
+  }
+
   // 2. Scherm aan houden tijdens het meelezen (waar de browser dat ondersteunt).
   let lock: { release(): Promise<void> } | null = null;
   async function keepAwake() {
