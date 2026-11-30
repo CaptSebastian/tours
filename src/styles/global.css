@@ -366,3 +366,5 @@ nav { display: flex; align-items: center; gap: .25rem; }
 .map-hint { margin: .6rem 0 0; }
 .jump { opacity: 0; pointer-events: none; transition: opacity .3s ease; }
 .jump.is-visible, .jump[open], .jump:focus-within { opacity: 1; pointer-events: auto; }
+.tour-map { position: relative; z-index: 0; isolation: isolate; }
+.jump { z-index: 2000; }
