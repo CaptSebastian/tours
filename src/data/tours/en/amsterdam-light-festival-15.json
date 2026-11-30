@@ -193,7 +193,14 @@
       "body": "<p><span class=\"part-label\">Weesperflat</span>The second place: the Weesperflat, with about 250 student homes. It's about students and the international student market. People cook in a shoebox and get evicted. Some of it is real, like the walls that push and the doors that open, and the rest is animation.</p>",
       "label": "4b",
       "anchor": "stop-4b",
-      "originalTitle": "Schaduwlevens"
+      "originalTitle": "Schaduwlevens",
+      "images": [
+        "/images/alf-15/schaduwlevens-2.webp"
+      ],
+      "photoCredit": {
+        "text": "© Google Street View",
+        "url": "https://www.google.com/streetview/"
+      }
     },
     {
       "id": "fluid-boundaries",
@@ -257,7 +264,14 @@
       "body": "<p><span class=\"part-label\">Sweets Hotel</span>The third place: the Sweets Hotel, in the old bridge keeper's house by the Hortus. It stands for tourism, and for how Amsterdam gives empty buildings a second life as homes. Politics, students and tourists, all pulling at one city.</p>",
       "label": "4c",
       "anchor": "stop-4c",
-      "originalTitle": "Schaduwlevens"
+      "originalTitle": "Schaduwlevens",
+      "images": [
+        "/images/alf-15/schaduwlevens-3.webp"
+      ],
+      "photoCredit": {
+        "text": "© Google Street View",
+        "url": "https://www.google.com/streetview/"
+      }
     },
     {
       "id": "het-ei",
