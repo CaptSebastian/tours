@@ -172,9 +172,9 @@ nav { display: flex; align-items: center; gap: .25rem; }
 .photo-credit:hover { white-space: normal; }
 .ending-credit { display: block; margin-top: .35rem; font-size: .75rem; color: #a9bccb !important; text-decoration: none; }
 .stop-media.two-images { display: grid; grid-template-columns: 1fr 1fr; }
-.artwork-meta { font-size: .8rem; color: var(--muted); margin: .75rem 0 0; }
+.artwork-meta { font-size: .8rem; color: var(--muted); margin: auto 0 0; padding-top: .75rem; }
 .caption { grid-column: 1 / -1; font-size: .85rem; color: var(--muted); padding: .5rem 1.25rem 0; margin: 0; }
-.stop-text { padding: 1.25rem 1.25rem 1.5rem; }
+.stop-text { padding: 1.25rem 1.25rem 1.5rem; display: flex; flex-direction: column; }
 .stop-text h2 { display: flex; align-items: baseline; gap: .6rem; }
 .stop-number {
   flex: none; display: inline-grid; place-items: center;
@@ -191,7 +191,7 @@ nav { display: flex; align-items: center; gap: .25rem; }
   .stop-media, .stop-media img { height: 100%; }
   .stop-media.two-images { grid-template-columns: 1fr; }
   .stop-media.two-images img { aspect-ratio: 4 / 3; height: auto; }
-  .stop-text { padding: 1.75rem 2rem; align-self: center; }
+  .stop-text { padding: 1.75rem 2rem; align-self: stretch; }
 }
 
 /* ===== Ga naar stop (zwevende knop) ===== */
