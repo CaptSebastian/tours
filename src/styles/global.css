@@ -172,6 +172,7 @@ nav { display: flex; align-items: center; gap: .25rem; }
 .photo-credit:hover { white-space: normal; }
 .ending-credit { display: block; margin-top: .35rem; font-size: .75rem; color: #a9bccb !important; text-decoration: none; }
 .stop-media.two-images { display: grid; grid-template-columns: 1fr 1fr; }
+.artwork-meta { font-size: .8rem; color: var(--muted); margin: .75rem 0 0; }
 .caption { grid-column: 1 / -1; font-size: .85rem; color: var(--muted); padding: .5rem 1.25rem 0; margin: 0; }
 .stop-text { padding: 1.25rem 1.25rem 1.5rem; }
 .stop-text h2 { display: flex; align-items: baseline; gap: .6rem; }

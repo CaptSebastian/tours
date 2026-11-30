@@ -15,6 +15,9 @@ export interface Stop {
   caption?: string;
   video?: string;
   body: string;
+  /** Kunstenaar(s) en land(en) van herkomst (ISO-landcodes), klein onder de tekst */
+  artist?: string;
+  country?: string[];
   /** Bronvermelding voor rechtenvrije foto's (Wikimedia Commons) */
   photoCredit?: Credit;
 }

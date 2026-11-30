@@ -17,7 +17,10 @@
       "images": [
         "/images/alf-15/little-light-big-hope.webp"
       ],
-      "caption": "Neil Flory (AU) & Salvatore Gullifa (AU)",
+      "artist": "Neil Flory & Salvatore Gullifa",
+      "country": [
+        "AU"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -31,7 +34,10 @@
       "images": [
         "/images/alf-15/we-are-here-coz-you-were-there.webp"
       ],
-      "caption": "Chila Kumari Burman (GB)",
+      "artist": "Chila Kumari Burman",
+      "country": [
+        "GB"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -45,7 +51,10 @@
       "images": [
         "/images/alf-15/fragmented-transmission.webp"
       ],
-      "caption": "Ivan Kalinichev (GE)",
+      "artist": "Ivan Kalinichev",
+      "country": [
+        "GE"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -59,7 +68,10 @@
       "images": [
         "/images/alf-15/schaduwlevens.webp"
       ],
-      "caption": "Thomas Maas, Coen van Bergeijk & René te Riele (NL)",
+      "artist": "Thomas Maas, Coen van Bergeijk & René te Riele",
+      "country": [
+        "NL"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -73,7 +85,10 @@
       "images": [
         "/images/alf-15/unbound.webp"
       ],
-      "caption": "Mario Carrillo (MX)",
+      "artist": "Mario Carrillo",
+      "country": [
+        "MX"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -87,7 +102,10 @@
       "images": [
         "/images/alf-15/the-leap.webp"
       ],
-      "caption": "Atelier Haute Cuisine (BE)",
+      "artist": "Atelier Haute Cuisine",
+      "country": [
+        "BE"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -101,7 +119,10 @@
       "images": [
         "/images/alf-15/inversion-waterfall.webp"
       ],
-      "caption": "UxU (TW)",
+      "artist": "UxU",
+      "country": [
+        "TW"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -115,7 +136,10 @@
       "images": [
         "/images/alf-15/tightrope-walkers-of-the-present.webp"
       ],
-      "caption": "Ángeles Nieto (ES)",
+      "artist": "Ángeles Nieto",
+      "country": [
+        "ES"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -129,7 +153,10 @@
       "images": [
         "/images/alf-15/less-less-less.webp"
       ],
-      "caption": "Maarten Baas (NL)",
+      "artist": "Maarten Baas",
+      "country": [
+        "NL"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -143,7 +170,10 @@
       "images": [
         "/images/alf-15/m2-your-housing-rights.webp"
       ],
-      "caption": "Meeus van Dis (NL)",
+      "artist": "Meeus van Dis",
+      "country": [
+        "NL"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -157,7 +187,10 @@
       "images": [
         "/images/alf-15/fluid-boundaries.webp"
       ],
-      "caption": "Ho Kun-Han & Chou Po-Ching (TW)",
+      "artist": "Ho Kun-Han & Chou Po-Ching",
+      "country": [
+        "TW"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -171,7 +204,10 @@
       "images": [
         "/images/alf-15/chez-matisse.webp"
       ],
-      "caption": "Tessa Verbei (NL)",
+      "artist": "Tessa Verbei",
+      "country": [
+        "NL"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -185,7 +221,10 @@
       "images": [
         "/images/alf-15/on-blank-pages.webp"
       ],
-      "caption": "Luzinterruptus (ES)",
+      "artist": "Luzinterruptus",
+      "country": [
+        "ES"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -199,7 +238,10 @@
       "images": [
         "/images/alf-15/het-ei.webp"
       ],
-      "caption": "Touki Delphine (NL)",
+      "artist": "Touki Delphine",
+      "country": [
+        "NL"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -213,7 +255,10 @@
       "images": [
         "/images/alf-15/invisible-vision.webp"
       ],
-      "caption": "Joris Strijbos (NL)",
+      "artist": "Joris Strijbos",
+      "country": [
+        "NL"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -227,7 +272,10 @@
       "images": [
         "/images/alf-15/darth-fisher.webp"
       ],
-      "caption": "Frankey (NL)",
+      "artist": "Frankey",
+      "country": [
+        "NL"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -241,7 +289,10 @@
       "images": [
         "/images/alf-15/wirwarweb.webp"
       ],
-      "caption": "KITE & Sajoscha Talirz (NL)",
+      "artist": "KITE & Sajoscha Talirz",
+      "country": [
+        "NL"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -255,7 +306,10 @@
       "images": [
         "/images/alf-15/light-as-air.webp"
       ],
-      "caption": "Chankalun (HK)",
+      "artist": "Chankalun",
+      "country": [
+        "HK"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
@@ -269,7 +323,10 @@
       "images": [
         "/images/alf-15/liquid-reveries.webp"
       ],
-      "caption": "Nicky Assmann (NL)",
+      "artist": "Nicky Assmann",
+      "country": [
+        "NL"
+      ],
       "photoCredit": {
         "text": "Amsterdam Light Festival · Guide Document Edition 15",
         "url": "https://amsterdamlightfestival.com/en"
