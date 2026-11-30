@@ -1,0 +1,69 @@
+{
+  "title": "Amsterdam Light Festival-tur",
+  "menuTitle": "Amsterdam Light Festival #15",
+  "intro": "<p>Välkommen till turen genom Amsterdam Light Festival! Den 15:e upplagan pågår från 26 november 2026 till 17 januari 2027, varje dag kl. 16.30–23.00. I år finns inget tema: arrangörerna låter konstnärerna hållas, vilket förklarar de fräcka, politiska och lite pikanta verken. Du kan läsa med guiden medan vi seglar, på ditt eget språk. Mer om festivalen hittar du på <a href=\"https://amsterdamlightfestival.com/en\" target=\"_blank\" rel=\"noopener\">deras webbplats</a>. Hälsningar, Sebastian</p>",
+  "credit": "Bilder och information om konstverken © Amsterdam Light Festival",
+  "card": {
+    "title": "Amsterdam Light Festival-kryssning",
+    "text": "Njut av turen genom Amsterdam Light Festival även om du inte talar engelska! Välj ditt språk i menyn."
+  },
+  "stops": {
+    "little-light-big-hope": {
+      "body": "<p>Ser ni cirkeln där? Just nu är den ganska svag, och det är avsiktligt. Varje gång någon trycker på den stora röda knappen, till höger om Kikkerbilsluis, färdas en ljuspuls till cirkeln och den blir lite ljusare. Sex meter bred, 3 000 lysdioder. <em>Så vitt jag vet är det billigaste sättet att förbättra världen att trycka på den.</em></p>"
+    },
+    "we-are-here-coz-you-were-there": {
+      "body": "<p>Montelbaanstoren har förvandlats till en glass, vilket jag tycker är en rättvis beskrivning. Chila Kumari Burmans pappa, en trollkonstnär från Indien, fick inget arbete i England och köpte därför en glassbil. Hon ritade längst bak som barn. Titeln säger: vi är här för att ni var där. Punjab och punk. Båda sanna.</p>"
+    },
+    "fragmented-transmission": {
+      "body": "<p>Vi seglar rakt under den. En ställning med en kabel av flimrande ljus, som bruset på en gammal tv. Ivan Kalinichev undrar om vi är närmare varandra nu när vi är mer uppkopplade än någonsin. Datacenter använder mycket energi och vatten, och molnet börjar skymma himlen. <em>Kanske värt att lägga undan telefonen en stund.</em></p>"
+    },
+    "schaduwlevens": {
+      "body": "<p>Den första av tre platser där kampen om utrymme i Amsterdam visas bakom fasaderna. På Stadshuset handlar det om vad staten gör åt bostadskrisen. En teatermakare, en arkitekt och en mediekonstnär byggde en scen och filmade den på fem dagar. Hyrorna här ligger ofta runt 2 500 € i månaden. Några av er vet redan det.</p><p>Den andra platsen: Weesperflat, med omkring 250 studentbostäder. Det handlar om studenter och den internationella studentmarknaden. Man lagar mat i en skokartong och blir vräkt. En del är verklig, som väggarna som trycker och dörrarna som öppnas, resten är animation.</p><p>Den tredje platsen: Sweets Hotel, i det gamla brovaktarhuset vid Hortus. Det står för turism och för hur Amsterdam ger tomma byggnader ett andra liv som bostäder. Politik, studenter och turister, alla drar i samma stad.</p>"
+    },
+    "unbound": {
+      "body": "<p>Stopera: stadshus och opera i en och samma byggnad. När det byggdes protesterade amsterdamarna under parollen ”Stop de Opera”, därav namnet. Många tycker också att det är lite fult. Mario Carrillo från Mexiko fyller de tomma rektanglarna med flytande färg, skapad med kod. Behagligt att titta på. Ibland lätt obehagligt. Det är meningen.</p>"
+    },
+    "the-leap": {
+      "body": "<p>Skulle du hoppa? Ett hopptorn på 17 meter på en brygga över Amstel. Tänk på en sommar vid poolen, barn som gör volter, publiken som hejar. De belgiska konstnärerna menar att vi kunde behöva lite mod nuförtiden, och varandra. <em>Amstel i november är inte idealisk för simning.</em></p>"
+    },
+    "inversion-waterfall": {
+      "body": "<p>Ett vattenfall som går uppåt. Arton meter, gjort av upp-och-nedvända julljus, av UxU från Taiwan. Det står inte på Amstelsluizen av en slump: på 1600-talet spolade dessa slussar ut smutsigt vatten ur staden. Att vända strömmen har fungerat här förut. Om vi klarar det för naturen återstår att se.</p>"
+    },
+    "tightrope-walkers-of-the-present": {
+      "body": "<p>Fem blå dansare som balanserar på murar, kaj och en husbåt. Ángeles Nieto böjer aluminiumtråden för hand, en vecka per figur, och hon bor i Amsterdam. Hennes första verk med ljus: bara en linje lyser, de andra belyses av den. Balans mellan säkert och inte riktigt säkert. Inte helt olikt att styra en båt.</p>"
+    },
+    "less-less-less": {
+      "body": "<p>En hög med neonskyltar som säger ”less, less, less”, vilket vid närmare påseende betyder ”mer”. Temu, snabbmode, doomscrolling, AI-slask. Här vid UvA handlar det om nyexaminerade vars jobb går till AI och vars lån blir dyrare varje år. Maarten Baas gjorde också klockan på Schiphol där en man flyttar visarna. Ett skämt med lite udd.</p>"
+    },
+    "m2-your-housing-rights": {
+      "body": "<p>En reklamskylt. Vad den säljer är mindre tydligt. Meeus van Dis ockuperade tidigare tomma kontor i Amsterdam och byggde detta av kontorstaklampor, nu i färg. Han har också gjort installationer för klubbar som började i tomma byggnader, som De School och Trouw. Budskapet: använd tomma byggnader. Ockupera, bo, dansa. Möjligen i den ordningen.</p>"
+    },
+    "fluid-boundaries": {
+      "body": "<p>Ljusbubblor som stiger ur vattnet. Konstnärerna är intresserade av gränsen mellan land och vatten. Från en båt ser staden faktiskt annorlunda ut: andra ljud, annat tempo. Detta är en av Amsterdams lugnaste kanaler. Till höger ligger Schaduwkade, med namnen på judar som hämtades från sina hem under ockupationen. En stunds tystnad känns passande.</p>"
+    },
+    "chez-matisse": {
+      "body": "<p>Fönster och ramar i Matisses stil. Mer än hundra barn från museets talangprogram gjorde glasmålningar av folie, som Matisse gjorde för sitt kapell i Vence. Ljuset faller på H'ART Museum, som visar sin Matisse-utställning till 14 februari. Vad som ramas in beror på var man står. <em>Träden och lyktstolparna räknas också.</em></p>"
+    },
+    "on-blank-pages": {
+      "body": "<p>Bokhyllor fulla av vita sidor som lyser. Till Reinwardt Academies 50-årsjubileum samlade studenter berättelser från alumner och grannar. Det är vattentåligt stenpapper och man kan skriva på det med en vanlig penna. Vid starten var ungefär 30 % fyllt. Berättelserna är konstverket. Någon här kanske lägger till en.</p>"
+    },
+    "het-ei": {
+      "body": "<p>Ett ägg gjort av gamla bakljus från bilar, som blinkar i takt med musiken. Varje ljus hade sin egen karaktär, som bilen det kom från. Nu samarbetar de, vilket trafik sällan lyckas med. Touki Delphine, en kollektiv från Amsterdam, visade det på Amsterdam Dance Event. Teknik och natur behöver inte vara motpoler.</p>"
+    },
+    "invisible-vision": {
+      "body": "<p>Tre robotar som tittar sig omkring, härmar varandra och visar sina ”tankar” som kod på huvudet. Joris Strijbos fascineras av fågelsvärmar och hur de rör sig tillsammans utan någon ledare. I upplaga 12 kunde man inte komma nära dem. Nu kan man det, och de ser ut som giraffer som lämnat Artis utan tillstånd. <em>Säg till om någon vinkar.</em></p>"
+    },
+    "darth-fisher": {
+      "body": "<p>Galaxens mest fruktade man, ledig en dag för att fiska. Hans ljussvärd är ett böjt fiskespö. Förr hängde han under Torontobrug, som såg ut som ett Star Wars-rymdskepp. Besökare klättrade upp på hans fötter för foton och en gång försökte någon stjäla honom. Nu är han fastskruvad. May the fish be with you.</p>"
+    },
+    "wirwarweb": {
+      "body": "<p>Ett nätverk av bollar byggt av omkring 1 600 barn i Amsterdam i grupp 7 och 8, med bakterier av återvunnen LEGO och K'nex. Det visar mikrobiomet: de osynliga bakterierna i marken och i magen. Barnen lär sig också visa besökare runt bland konstverken. Några är kanske bättre på det än jag. Det håller vi helst oss emellan.</p>"
+    },
+    "light-as-air": {
+      "body": "<p>Rök från en skorsten, eller en vindpust. Det handlar om ren luft. Bredvid ARCAM finns två sensorer, och när två personer rör vid dem och håller varandra i handen tänds verket. Ren luft kräver samarbete. Originalet var neon från Hongkong, men att skicka glaset var inte särskilt grönt, så det här är LED. Förnuftigt.</p>"
+    },
+    "liquid-reveries": {
+      "body": "<p>Det ser ut som ett oljeutsläpp på NEMO. Det är tvål. Nicky Assmann drar tvålfilmer uppåt och låter ljuset sköta resten: långsamt, turbulent, lite som vädret på sistone. NEMO:s kopparfasad förändras också och blir långsamt grön genom oxidation. Två saker formade av naturen, på ganska olika tidsskalor. Tack för att ni seglade med mig i kväll.</p>"
+    }
+  }
+}

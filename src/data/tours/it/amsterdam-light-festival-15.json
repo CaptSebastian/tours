@@ -1,0 +1,69 @@
+{
+  "title": "Tour dell'Amsterdam Light Festival",
+  "menuTitle": "Amsterdam Light Festival #15",
+  "intro": "<p>Benvenuti al tour dell'Amsterdam Light Festival! La 15ª edizione si svolge dal 26 novembre 2026 al 17 gennaio 2027, ogni giorno dalle 16:30 alle 23:00. Quest'anno non c'è un tema: gli organizzatori lasciano che gli artisti facciano a modo loro, il che spiega le opere sfacciate, politiche e un po' piccanti. Durante la navigazione potete leggere insieme alla guida, nella vostra lingua. Per saperne di più sul festival visitate <a href=\"https://amsterdamlightfestival.com/en\" target=\"_blank\" rel=\"noopener\">il loro sito</a>. Un saluto, Sebastian</p>",
+  "credit": "Immagini e informazioni sulle opere © Amsterdam Light Festival",
+  "card": {
+    "title": "Crociera dell'Amsterdam Light Festival",
+    "text": "Goditi il tour dell'Amsterdam Light Festival anche se non parli inglese! Scegli la tua lingua dal menu."
+  },
+  "stops": {
+    "little-light-big-hope": {
+      "body": "<p>Vedete quel cerchio? Al momento è piuttosto spento, ed è voluto. Ogni volta che qualcuno preme il grande pulsante rosso, a destra del Kikkerbilsluis, un impulso di luce arriva al cerchio e lo rende un po' più luminoso. Sei metri di larghezza, 3.000 LED. <em>Per quanto ne so, premerlo è il modo più economico per migliorare il mondo.</em></p>"
+    },
+    "we-are-here-coz-you-were-there": {
+      "body": "<p>La Montelbaanstoren è stata trasformata in un gelato, che mi sembra una descrizione giusta. Il padre di Chila Kumari Burman, un mago indiano, non trovava lavoro in Inghilterra e così comprò un furgone dei gelati. Lei disegnava sul retro da bambina. Il titolo dice: siamo qui perché voi eravate lì. Punjab e punk. Entrambi veri.</p>"
+    },
+    "fragmented-transmission": {
+      "body": "<p>Ci passiamo proprio sotto. Un'impalcatura con un cavo di luce tremolante, come il disturbo di una vecchia TV. Ivan Kalinichev si chiede se siamo più vicini, ora che siamo più connessi che mai. I data center consumano molta energia e acqua, e il cloud comincia a coprirci il cielo. <em>Forse vale la pena mettere via il telefono per un minuto.</em></p>"
+    },
+    "schaduwlevens": {
+      "body": "<p>Il primo di tre luoghi in cui la lotta per lo spazio ad Amsterdam viene mostrata dietro le facciate. Al Municipio si parla di ciò che fa il governo contro la crisi abitativa. Un regista teatrale, un architetto e un media artist hanno costruito una scenografia e l'hanno filmata in cinque giorni. Gli affitti qui sono spesso intorno ai 2.500 € al mese. Alcuni di voi lo sanno già.</p><p>Il secondo luogo: il Weesperflat, con circa 250 alloggi per studenti. Si parla di studenti e del mercato degli studenti internazionali. Si cucina in una scatola da scarpe e si viene sfrattati. Una parte è reale, come i muri che spingono e le porte che si aprono; il resto è animazione.</p><p>Il terzo luogo: lo Sweets Hotel, nella vecchia casa del guardiano del ponte vicino all'Hortus. Rappresenta il turismo e il modo in cui Amsterdam dà una seconda vita agli edifici vuoti trasformandoli in abitazioni. Politica, studenti e turisti, tutti tirano una sola città.</p>"
+    },
+    "unbound": {
+      "body": "<p>La Stopera: municipio e opera in un unico edificio. Quando fu costruito, gli amsterdamesi protestarono con lo slogan «Stop de Opera», da cui il nome. Molti lo trovano anche un po' brutto. Mario Carrillo, dal Messico, riempie quei rettangoli vuoti di colore fluido, creato con il codice. Piacevole da guardare. A volte leggermente inquietante. È voluto.</p>"
+    },
+    "the-leap": {
+      "body": "<p>Vi buttereste? Un trampolino di 17 metri su un pontile sopra l'Amstel. Pensate a un'estate in piscina, bambini che fanno capriole, il pubblico che applaude. Gli artisti belgi suggeriscono che di questi tempi ci servirebbe un po' di coraggio, e di aiutarci a vicenda. <em>L'Amstel a novembre non è l'ideale per nuotare.</em></p>"
+    },
+    "inversion-waterfall": {
+      "body": "<p>Una cascata che sale. Diciotto metri, fatta di luci di Natale capovolte, da UxU di Taiwan. Non è un caso che si trovi sulle Amstelsluizen: nel XVII secolo queste chiuse spingevano l'acqua sporca fuori dalla città. Invertire la corrente qui ha già funzionato una volta. Se ci riusciremo anche per la natura resta una domanda aperta.</p>"
+    },
+    "tightrope-walkers-of-the-present": {
+      "body": "<p>Cinque danzatori blu in equilibrio su muri, banchina e una casa galleggiante. Ángeles Nieto piega il filo d'alluminio a mano, una settimana per figura, e vive ad Amsterdam. La sua prima opera con la luce: solo una linea brilla, le altre sono illuminate da essa. Equilibrio tra sicuro e non del tutto sicuro. Un po' come guidare una barca.</p>"
+    },
+    "less-less-less": {
+      "body": "<p>Un mucchio di insegne al neon che dicono «less, less, less», che a guardar bene significa «più». Temu, fast fashion, doomscrolling, AI slop. Qui all'UvA si parla dei laureati i cui lavori vanno all'IA e i cui prestiti costano di più ogni anno. Maarten Baas ha fatto anche l'orologio di Schiphol in cui un uomo sposta le lancette. Una battuta con un po' di veleno.</p>"
+    },
+    "m2-your-housing-rights": {
+      "body": "<p>Un cartellone pubblicitario. Cosa venda è meno ovvio. Meeus van Dis occupava un tempo uffici vuoti ad Amsterdam e ha costruito questo con plafoniere da ufficio, ora a colori. Ha fatto anche installazioni per locali nati in edifici vuoti, come De School e Trouw. Il messaggio: usate gli edifici vuoti. Occupa, vivi, balla. Forse in quest'ordine.</p>"
+    },
+    "fluid-boundaries": {
+      "body": "<p>Bolle di luce che salgono dall'acqua. Agli artisti interessa il confine tra terra e acqua. Da una barca la città sembra davvero diversa: altri suoni, altro ritmo. È uno dei canali più tranquilli di Amsterdam. A destra c'è lo Schaduwkade, con i nomi degli ebrei portati via dalle loro case durante l'occupazione. Un momento di silenzio sembra appropriato.</p>"
+    },
+    "chez-matisse": {
+      "body": "<p>Finestre e cornici nello stile di Matisse. Più di cento bambini del programma talenti del museo hanno realizzato vetrate con pellicola, come fece Matisse per la sua cappella di Vence. La luce cade sull'H'ART Museum, che ospita la mostra su Matisse fino al 14 febbraio. Ciò che viene inquadrato dipende da dove ci si trova. <em>Contano anche gli alberi e i lampioni.</em></p>"
+    },
+    "on-blank-pages": {
+      "body": "<p>Librerie piene di pagine bianche che brillano. Per il 50º anniversario della Reinwardt Academie, gli studenti hanno raccolto storie di ex allievi e vicini. È carta di pietra resistente all'acqua e ci si può scrivere con una penna normale. All'inizio era riempito circa il 30%. Le storie sono l'opera. Magari qualcuno qui ne aggiungerà una.</p>"
+    },
+    "het-ei": {
+      "body": "<p>Un uovo fatto di vecchi fanali posteriori di auto, che lampeggia a tempo di musica. Ogni luce aveva il suo carattere, come l'auto da cui veniva. Ora collaborano, cosa che il traffico raramente riesce a fare. Touki Delphine, un collettivo di Amsterdam, lo ha presentato all'Amsterdam Dance Event. Tecnologia e natura non devono essere in conflitto.</p>"
+    },
+    "invisible-vision": {
+      "body": "<p>Tre robot che si guardano intorno, si copiano a vicenda e mostrano i loro «pensieri» come codice sulla testa. Joris Strijbos è affascinato dagli stormi di uccelli e da come si muovono insieme senza un capo. All'edizione 12 non ci si poteva avvicinare. Ora sì, e sembrano giraffe che hanno lasciato Artis senza permesso. <em>Ditemi se uno saluta.</em></p>"
+    },
+    "darth-fisher": {
+      "body": "<p>L'uomo più temuto della galassia, con un giorno libero per pescare. La sua spada laser è una canna da pesca curva. Un tempo pendeva sotto il Torontobrug, che sembrava un'astronave di Star Wars. I visitatori salivano sui suoi piedi per fare foto e una volta qualcuno ha provato a rubarlo. Ora è imbullonato. May the fish be with you.</p>"
+    },
+    "wirwarweb": {
+      "body": "<p>Una rete di sfere costruita da circa 1.600 bambini di Amsterdam dei gruppi 7 e 8, con batteri fatti di LEGO e K'nex riciclati. Mostra il microbioma: i batteri invisibili nel suolo e nello stomaco. I bambini imparano anche a guidare i visitatori tra le opere. Alcuni forse sono più bravi di me. Preferirei che restasse tra noi.</p>"
+    },
+    "light-as-air": {
+      "body": "<p>Fumo da una ciminiera, o una folata di vento. Parla di aria pulita. Accanto ad ARCAM ci sono due sensori, e quando due persone li toccano e si tengono per mano, l'opera si accende. L'aria pulita richiede collaborazione. L'originale era di neon da Hong Kong, ma spedire il vetro non era molto ecologico, quindi questa è a LED. Sensato.</p>"
+    },
+    "liquid-reveries": {
+      "body": "<p>Sembra una chiazza di petrolio sul NEMO. È sapone. Nicky Assmann tira verso l'alto pellicole di sapone e lascia fare il resto alla luce: lento, turbolento, un po' come il tempo ultimamente. Anche la facciata in rame del NEMO cambia, diventando lentamente verde per ossidazione. Due cose modellate dalla natura, su tempi piuttosto diversi. Grazie per aver navigato con me stasera.</p>"
+    }
+  }
+}
