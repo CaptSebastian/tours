@@ -144,7 +144,7 @@ const offlineUrls = [
     let active: HTMLButtonElement | null = null;
     let runId = 0;
     const reset = () => {
-      buttons.forEach((b) => { b.classList.remove('is-on'); b.querySelector('span')!.textContent = b.dataset.listen!; });
+      buttons.forEach((b) => { b.classList.remove('is-on'); b.setAttribute('aria-label', b.dataset.listen!); b.title = b.dataset.listen!; });
       active = null;
     };
     const pickVoice = (tag: string) => {
@@ -176,7 +176,7 @@ const offlineUrls = [
           return u;
         };
         const myRun = ++runId;
-        active = b; b.classList.add('is-on'); b.querySelector('span')!.textContent = b.dataset.stop!;
+        active = b; b.classList.add('is-on'); b.setAttribute('aria-label', b.dataset.stop!); b.title = b.dataset.stop!;
         const speakBody = () => {
           if (active !== b || myRun !== runId) return;
           parts.forEach((txt, i) => {

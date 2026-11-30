@@ -368,6 +368,12 @@ nav { display: flex; align-items: center; gap: .25rem; }
 .jump.is-visible, .jump[open], .jump:focus-within { opacity: 1; pointer-events: auto; }
 .tour-map { position: relative; z-index: 0; isolation: isolate; }
 .jump { z-index: 2000; }
-.listen { display: inline-flex; align-items: center; gap: .4rem; margin: 0 0 .75rem; padding: .4rem .85rem; border: 1px solid var(--line, #cfc8b8); border-radius: 999px; background: transparent; color: inherit; font: 600 .85rem/1 var(--font-body); cursor: pointer; }
+.stop-head { display: flex; align-items: flex-start; justify-content: space-between; gap: .75rem; }
+.stop-head h2 { margin-top: 0; }
+.listen { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; border: 1px solid var(--line, #cfc8b8); border-radius: 50%; background: transparent; color: inherit; cursor: pointer; }
 .listen[hidden] { display: none; }
+.listen svg { width: 22px; height: 22px; fill: currentColor; }
+.listen .ic-stop { display: none; }
 .listen.is-on { background: var(--brass); color: #1b1307; border-color: var(--brass); }
+.listen.is-on .ic-play { display: none; }
+.listen.is-on .ic-stop { display: block; }
