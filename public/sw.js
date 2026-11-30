@@ -7,7 +7,7 @@
 //
 // Verhoog VERSION als je wilt dat alle telefoons de opgeslagen kopie weggooien.
 
-const VERSION = 'v1';
+const VERSION = 'v2';
 const PAGES = `pages-${VERSION}`;
 const ASSETS = `assets-${VERSION}`;
 
@@ -79,8 +79,9 @@ self.addEventListener('message', (event) => {
         const cache = await caches.open(isPage ? PAGES : ASSETS);
         if (await cache.match(url.href)) return;
         try {
-          const res = await fetch(url.href, { mode: same ? 'same-origin' : 'no-cors' });
-          if (res.ok || res.type === 'opaque') await cache.put(url.href, res);
+          // Andere sites (kaarttegels, kaartbibliotheek) liefst met CORS: dat is zuiniger met opslagruimte.
+          let res = await fetch(url.href, { mode: same ? 'same-origin' : 'cors' }).catch(() => (same ? null : fetch(url.href, { mode: 'no-cors' })));
+          if (res && (res.ok || res.type === 'opaque')) await cache.put(url.href, res);
         } catch {}
       })
     ).then(() => event.source?.postMessage({ type: 'precached' }))

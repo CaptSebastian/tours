@@ -17,8 +17,30 @@ const tour = getTour(slug, lang);
 const hasOwnMap = Object.keys(import.meta.glob('../../data/maps/*.json')).some((k) => k.endsWith(`/${slug}.json`));
 const { title, intro, credit, map, stops, card, endImage, reviewUrl, fallback } = tour;
 
+// Kaarttegels van het tourgebied (zoom 13–17) en de kaartbibliotheek, zodat de kaart en "toon het verhaal bij mijn locatie" ook zonder internet werken.
+function mapUrls() {
+  if (!hasOwnMap) return [];
+  const mods = import.meta.glob('../../data/maps/*.json', { eager: true }) as Record<string, any>;
+  const pts: number[][] = Object.values(mods[`../../data/maps/${slug}.json`]?.default?.points ?? {}) as number[][];
+  if (!pts.length) return [];
+  const pad = 0.003;
+  const lat0 = Math.min(...pts.map((p) => p[0])) - pad, lat1 = Math.max(...pts.map((p) => p[0])) + pad;
+  const lon0 = Math.min(...pts.map((p) => p[1])) - pad, lon1 = Math.max(...pts.map((p) => p[1])) + pad;
+  const tx = (lon: number, z: number) => Math.floor(((lon + 180) / 360) * 2 ** z);
+  const ty = (lat: number, z: number) => {
+    const r = (lat * Math.PI) / 180;
+    return Math.floor(((1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2) * 2 ** z);
+  };
+  const urls = ['https://unpkg.com/leaflet@1.9.4/dist/leaflet.js', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css'];
+  for (let z = 13; z <= 17; z++)
+    for (let x = tx(lon0, z); x <= tx(lon1, z); x++)
+      for (let y = ty(lat1, z); y <= ty(lat0, z); y++) urls.push(`https://tile.openstreetmap.org/${z}/${x}/${y}.png`);
+  return urls;
+}
+
 // Alles wat nodig is om de tour offline te lezen: de pagina, de foto's en de tipspagina.
 const offlineUrls = [
+  ...mapUrls(),
   `/${lang}/${slug}/`,
   `/${lang}/tips/`,
   ...stops.flatMap((s) => s.images ?? []),
