@@ -379,3 +379,4 @@ nav { display: flex; align-items: center; gap: .25rem; }
 .listen.is-on .ic-stop { display: block; }
 .part-label { display: block; font-size: .8rem; font-weight: 600; letter-spacing: .02em; color: var(--muted); margin-bottom: .15rem; }
 .prose p[id^="stop-"] { scroll-margin-top: 1rem; }
+.hero .hero-locate { font-size: .95rem; margin-top: .6rem; color: #b9cad5; }
