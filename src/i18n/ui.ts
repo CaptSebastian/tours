@@ -48,6 +48,7 @@ const en = {
   'promo.title': "Captain's Amsterdam tips",
   'promo.text': "Where Sebastian likes to eat, drink, shop and wander himself — with a map link for every place.",
   'promo.button': "Sebastian's {n} tips",
+  'promo.eyebrow': "From the captain's notebook",
   'promo.rotate': "The best {x} in Amsterdam.",
   'promo.items': "bitterballen|poffertjes|cafés|herring|stroopwafels",
 
