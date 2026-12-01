@@ -381,3 +381,6 @@ nav { display: flex; align-items: center; gap: .25rem; }
 .prose p[id^="stop-"] { scroll-margin-top: 1rem; }
 .hero .hero-locate { font-size: .95rem; margin-top: .6rem; color: #b9cad5; }
 .btn-sample { display: inline-block; margin: 0 .15em; padding: .35em .8em; border-radius: 999px; background: #0f2a3d; color: #fff; border: 1px solid rgba(255,255,255,.35); font: 600 .85em/1.25 var(--font-body); white-space: normal; text-align: center; vertical-align: middle; }
+.hero-listen[hidden] { display: none; }
+.hero .home-listen { display: inline-grid; vertical-align: middle; margin: 0 .25em; width: 2.2rem; height: 2.2rem; color: #fff; border-color: rgba(255,255,255,.55); }
+.hero .home-listen.is-on { background: var(--brass); color: #1b1307; border-color: var(--brass); }
