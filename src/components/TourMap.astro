@@ -67,7 +67,7 @@ const points = data
           let best = null, bd = Infinity;
           for (const s of points) { const d = map.distance(ll, s.p); if (d < bd) { bd = d; best = s; } }
           if (best && bd < 100) {
-            window.__nearStop = anchorOf(best); near.hidden = false; near.href = `#${anchorOf(best)}`; near.textContent = el.dataset.near.replace('{n}', best.n);
+            window.__nearStop = anchorOf(best); (window.__reached ||= new Set()).add(anchorOf(best)); near.hidden = false; near.href = `#${anchorOf(best)}`; near.textContent = el.dataset.near.replace('{n}', best.n);
             if (best.l !== lastN) { lastN = best.l; pending = anchorOf(best); flush(); }
           } else { near.hidden = true; window.__nearStop = null; }
         }
@@ -80,6 +80,8 @@ const points = data
           if (touching || wait > 0) { timer = setTimeout(flush, wait || 300); return; }
           const target = document.getElementById(pending);
           pending = null;
+          // Terwijl er wordt voorgelezen, bepaalt de stem het tempo: dan scrollt alleen de voorlees-functie.
+          if (window.__audioOn) return;
           if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
         addEventListener('touchstart', () => { touching = true; }, { passive: true });

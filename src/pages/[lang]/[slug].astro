@@ -146,15 +146,28 @@ const offlineUrls = [
     const reset = () => {
       buttons.forEach((b) => { b.classList.remove('is-on'); b.setAttribute('aria-label', b.dataset.listen!); b.title = b.dataset.listen!; });
       active = null;
+      (window as any).__audioOn = false;
+      clearInterval(watchdog);
     };
+    let watchdog: number;
     const pickVoice = (tag: string) => {
       const base = tag.split('-')[0].toLowerCase();
       const voices = speechSynthesis.getVoices();
       return voices.find((v) => v.lang.replace('_', '-').toLowerCase() === tag.toLowerCase()) || voices.find((v) => v.lang.toLowerCase().startsWith(base));
     };
+    // Welke stop komt hierna? De volgende, of (met gedeelde locatie) de verste stop waar je al langs bent gevaren.
+    const nextButton = (b: HTMLButtonElement) => {
+      let ni = buttons.indexOf(b) + 1;
+      const reached = (window as any).__reached as Set<string> | undefined;
+      reached?.forEach((id) => {
+        const nb = document.getElementById(id)?.closest('.stop')?.querySelector<HTMLButtonElement>('.listen');
+        const k = nb ? buttons.indexOf(nb) : -1;
+        if (k > ni) ni = k;
+      });
+      return buttons[ni];
+    };
     // Eén stop voorlezen. Daarna automatisch door naar de volgende, tot er op stop wordt gedrukt.
     const play = (b: HTMLButtonElement) => {
-      runId++;
       speechSynthesis.cancel();
       reset();
       const stop = b.closest('.stop')!;
@@ -169,38 +182,53 @@ const offlineUrls = [
       // In stukken, want sommige telefoons breken lange teksten af. Eerst de titel, 1 seconde stilte, dan het verhaal.
       const parts = body.match(/[^.!?。！？]+[.!?。！？]*/g) ?? [body];
       const myRun = ++runId;
+      const alive = () => active === b && myRun === runId;
+      let finished = false, started = false;
       const make = (txt: string) => {
         const u = new SpeechSynthesisUtterance(txt.trim());
         u.lang = voice?.lang ?? tag; if (voice) u.voice = voice;
-        u.onerror = (e) => { if (active === b && myRun === runId && (e as SpeechSynthesisErrorEvent).error !== 'interrupted' && (e as SpeechSynthesisErrorEvent).error !== 'canceled') reset(); };
+        u.onstart = () => { started = true; };
         return u;
       };
-      active = b; b.classList.add('is-on'); b.setAttribute('aria-label', b.dataset.stop!); b.title = b.dataset.stop!;
-      const next = () => {
-        if (active !== b || myRun !== runId) return;
-        const i = buttons.indexOf(b);
-        let n: HTMLButtonElement | undefined = buttons[i + 1];
-        // Is de locatie gedeeld en ben je al verder? Ga dan door op de stop waar je nu bent.
-        const near = (window as any).__nearStop as string | null | undefined;
-        const nb = near ? document.getElementById(near)?.closest('.stop')?.querySelector<HTMLButtonElement>('.listen') : null;
-        if (nb && buttons.indexOf(nb) > i) n = nb;
+      active = b; (window as any).__audioOn = true;
+      b.classList.add('is-on'); b.setAttribute('aria-label', b.dataset.stop!); b.title = b.dataset.stop!;
+      // Klaar met deze stop: scroll naar de volgende en lees die voor. Maar één keer per stop.
+      const done = () => {
+        if (finished || !alive()) return;
+        finished = true;
+        clearInterval(watchdog);
+        const n = nextButton(b);
         if (!n) { reset(); return; }
         n.closest('.stop')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        setTimeout(() => { if (active === b && myRun === runId) play(n!); }, 1500);
+        setTimeout(() => { if (alive()) play(n); }, 1500);
+      };
+      const speakAll = () => {
+        if (!alive()) return;
+        if (title) {
+          const t = make(title);
+          t.onend = () => { setTimeout(speakBody, 1000); };
+          speechSynthesis.speak(t);
+        } else speakBody();
       };
       const speakBody = () => {
-        if (active !== b || myRun !== runId) return;
+        if (!alive()) return;
         parts.forEach((txt, i) => {
           const u = make(txt);
-          if (i === parts.length - 1) u.onend = next;
+          if (i === parts.length - 1) u.onend = done;
           speechSynthesis.speak(u);
         });
       };
-      if (title) {
-        const t = make(title);
-        t.onend = () => { setTimeout(speakBody, 1000); };
-        speechSynthesis.speak(t);
-      } else speakBody();
+      // Sommige telefoons slikken een eerste spreekopdracht in vlak na cancel(); daarom even wachten.
+      setTimeout(speakAll, 250);
+      // Vangnet: als de telefoon het einde-signaal niet geeft, kijken we zelf of de stem klaar is.
+      let idle = 0, silentTicks = 0;
+      watchdog = window.setInterval(() => {
+        if (!alive()) { clearInterval(watchdog); return; }
+        if (speechSynthesis.speaking || speechSynthesis.pending) { idle = 0; silentTicks = 0; return; }
+        if (!started) { if (++silentTicks === 6) { speechSynthesis.cancel(); speakAll(); } return; }
+        // Even wachten: tussen titel en verhaal zit een bewuste pauze van 1 seconde.
+        if (++idle >= 4 && parts.length) done();
+      }, 1000);
     };
     buttons.forEach((b) => {
       b.hidden = false;
