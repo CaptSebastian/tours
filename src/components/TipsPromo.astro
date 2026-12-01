@@ -14,7 +14,6 @@ const [pre, post] = t(lang, 'promo.rotate').split('{x}');
   <div>
     {rotate ? (
       <>
-        <p class="promo-eyebrow">{t(lang, 'promo.title')}</p>
         <h2 class="promo-rotate" aria-live="off" data-items={items.join('|')}>{pre}<span class="promo-word">{items[0]}</span>{post}</h2>
       </>
     ) : <h2>{t(lang, 'promo.title')}</h2>}
