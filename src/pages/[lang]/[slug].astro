@@ -146,7 +146,6 @@ const offlineUrls = [
     const reset = () => {
       buttons.forEach((b) => { b.classList.remove('is-on'); b.setAttribute('aria-label', b.dataset.listen!); b.title = b.dataset.listen!; });
       active = null;
-      (window as any).__audioOn = false;
       clearInterval(watchdog);
     };
     let watchdog: number;
@@ -155,18 +154,7 @@ const offlineUrls = [
       const voices = speechSynthesis.getVoices();
       return voices.find((v) => v.lang.replace('_', '-').toLowerCase() === tag.toLowerCase()) || voices.find((v) => v.lang.toLowerCase().startsWith(base));
     };
-    // Welke stop komt hierna? De volgende, of (met gedeelde locatie) de verste stop waar je al langs bent gevaren.
-    const nextButton = (b: HTMLButtonElement) => {
-      let ni = buttons.indexOf(b) + 1;
-      const reached = (window as any).__reached as Set<string> | undefined;
-      reached?.forEach((id) => {
-        const nb = document.getElementById(id)?.closest('.stop')?.querySelector<HTMLButtonElement>('.listen');
-        const k = nb ? buttons.indexOf(nb) : -1;
-        if (k > ni) ni = k;
-      });
-      return buttons[ni];
-    };
-    // Eén stop voorlezen. Daarna automatisch door naar de volgende, tot er op stop wordt gedrukt.
+    // Eén stop voorlezen. Daarna stopt de stem; de gast kiest zelf de volgende (of de kaart scrolt mee met de locatie).
     const play = (b: HTMLButtonElement) => {
       speechSynthesis.cancel();
       reset();
@@ -190,17 +178,13 @@ const offlineUrls = [
         u.onstart = () => { started = true; };
         return u;
       };
-      active = b; (window as any).__audioOn = true;
+      active = b;
       b.classList.add('is-on'); b.setAttribute('aria-label', b.dataset.stop!); b.title = b.dataset.stop!;
-      // Klaar met deze stop: scroll naar de volgende en lees die voor. Maar één keer per stop.
+      // Klaar met deze stop: knop terugzetten. Niet automatisch door, want de stem hoort bij de plek.
       const done = () => {
         if (finished || !alive()) return;
         finished = true;
-        clearInterval(watchdog);
-        const n = nextButton(b);
-        if (!n) { reset(); return; }
-        n.closest('.stop')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        setTimeout(() => { if (alive()) play(n); }, 1500);
+        reset();
       };
       const speakAll = () => {
         if (!alive()) return;
