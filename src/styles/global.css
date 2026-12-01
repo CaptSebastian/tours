@@ -380,3 +380,4 @@ nav { display: flex; align-items: center; gap: .25rem; }
 .part-label { display: block; font-size: .8rem; font-weight: 600; letter-spacing: .02em; color: var(--muted); margin-bottom: .15rem; }
 .prose p[id^="stop-"] { scroll-margin-top: 1rem; }
 .hero .hero-locate { font-size: .95rem; margin-top: .6rem; color: #b9cad5; }
+.btn-sample { display: inline-block; margin: 0 .15em; padding: .35em .8em; border-radius: 999px; background: #0f2a3d; color: #fff; border: 1px solid rgba(255,255,255,.35); font: 600 .85em/1.25 var(--font-body); white-space: normal; text-align: center; vertical-align: middle; }
