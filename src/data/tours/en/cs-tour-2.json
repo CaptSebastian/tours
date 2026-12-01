@@ -6,7 +6,7 @@
   "card": {
     "title": "Damrak",
     "text": "Choose your favourite language in the menu and enjoy the tour.",
-    "image": "/images/commons/cs-tour-2-amsterdam-central-station.webp"
+    "image": "/images/commons/cs-tour-2-card.webp"
   },
   "stops": [
     {
@@ -58,7 +58,7 @@
       "body": "<p>A floating Chinese restaurant, modelled on the famous floating restaurants of Hong Kong. With its pagoda-style decks it is one of the most photographed restaurants in Amsterdam, and it has a great view over the water. Delicious food!</p>",
       "photoCredit": {
         "text": "Ibex73 · CC BY 4.0",
-        "url": "https://commons.wikimedia.org/wiki/File:Restaurant_Sea_Palace,_Amsterdam_03.jpg"
+        "url": "https://commons.wikimedia.org/wiki/File:Restaurant_Sea_Palace,_Amsterdam_01.jpg"
       }
     },
     {
@@ -70,8 +70,8 @@
       ],
       "body": "<p>Full name is “New Metropolis,” this is a “hands-on” scientific museum for children, designed by Renzo Piano and it also serves as the entrance to the IJ tunnel with a large terrace on the sloping side.</p>",
       "photoCredit": {
-        "text": "Elekes Andor · CC BY-SA 4.0",
-        "url": "https://commons.wikimedia.org/wiki/File:Nemo_Science_Museum.jpg"
+        "text": "Ank Kumar · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:2018_-_NEMO_Science_Museum,_Amsterdam,_Netherlands_(_Ank_Kumar_)_04.jpg"
       }
     },
     {
@@ -383,10 +383,10 @@
   ],
   "endImage": "/images/commons/cs-tour-2-end.webp",
   "reviewUrl": "https://www.tripadvisor.nl/UserReviewEdit-g188590-d12934129-Eco_Boats_Amsterdam-Amsterdam_North_Holland_Province.html",
-  "commonsConfig": "ccd11f87c9a6",
+  "commonsConfig": "6a785209aff0",
   "cardCredit": {
-    "text": "Dietmar Rabich · CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Centraal_Station_--_2015_--_7269.jpg"
+    "text": "Basile Morin · CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Water_reflection_of_canal_houses_at_blue_hour_in_Damrak_Amsterdam_the_Netherlands.jpg"
   },
   "endCredit": {
     "text": "Tezd · CC BY-SA 3.0",
