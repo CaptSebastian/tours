@@ -67,9 +67,9 @@ const points = data
           let best = null, bd = Infinity;
           for (const s of points) { const d = map.distance(ll, s.p); if (d < bd) { bd = d; best = s; } }
           if (best && bd < 100) {
-            near.hidden = false; near.href = `#${anchorOf(best)}`; near.textContent = el.dataset.near.replace('{n}', best.n);
+            window.__nearStop = anchorOf(best); near.hidden = false; near.href = `#${anchorOf(best)}`; near.textContent = el.dataset.near.replace('{n}', best.n);
             if (best.l !== lastN) { lastN = best.l; pending = anchorOf(best); flush(); }
-          } else near.hidden = true;
+          } else { near.hidden = true; window.__nearStop = null; }
         }
         // Automatisch naar het juiste verhaal scrollen, maar nooit terwijl de duim op het scherm ligt.
         let lastN = null, pending = null, touching = false, lastTouch = 0, timer;

@@ -152,6 +152,56 @@ const offlineUrls = [
       const voices = speechSynthesis.getVoices();
       return voices.find((v) => v.lang.replace('_', '-').toLowerCase() === tag.toLowerCase()) || voices.find((v) => v.lang.toLowerCase().startsWith(base));
     };
+    // Eén stop voorlezen. Daarna automatisch door naar de volgende, tot er op stop wordt gedrukt.
+    const play = (b: HTMLButtonElement) => {
+      runId++;
+      speechSynthesis.cancel();
+      reset();
+      const stop = b.closest('.stop')!;
+      const h = stop.querySelector('h2')?.cloneNode(true) as HTMLElement | undefined;
+      h?.querySelector('.stop-number')?.remove(); h?.querySelector('.listen')?.remove();
+      const title = h?.textContent?.replace(/\s+/g, ' ').trim() ?? '';
+      const proseEl = stop.querySelector('.prose')?.cloneNode(true) as HTMLElement | undefined;
+      proseEl?.querySelectorAll('.part-label').forEach((x) => x.remove());
+      const body = proseEl?.textContent?.replace(/\s+/g, ' ').trim() ?? '';
+      const tag = bcp[b.dataset.lang ?? 'en'] ?? 'en-GB';
+      const voice = pickVoice(tag);
+      // In stukken, want sommige telefoons breken lange teksten af. Eerst de titel, 1 seconde stilte, dan het verhaal.
+      const parts = body.match(/[^.!?。！？]+[.!?。！？]*/g) ?? [body];
+      const myRun = ++runId;
+      const make = (txt: string) => {
+        const u = new SpeechSynthesisUtterance(txt.trim());
+        u.lang = voice?.lang ?? tag; if (voice) u.voice = voice;
+        u.onerror = (e) => { if (active === b && myRun === runId && (e as SpeechSynthesisErrorEvent).error !== 'interrupted' && (e as SpeechSynthesisErrorEvent).error !== 'canceled') reset(); };
+        return u;
+      };
+      active = b; b.classList.add('is-on'); b.setAttribute('aria-label', b.dataset.stop!); b.title = b.dataset.stop!;
+      const next = () => {
+        if (active !== b || myRun !== runId) return;
+        const i = buttons.indexOf(b);
+        let n: HTMLButtonElement | undefined = buttons[i + 1];
+        // Is de locatie gedeeld en ben je al verder? Ga dan door op de stop waar je nu bent.
+        const near = (window as any).__nearStop as string | null | undefined;
+        const nb = near ? document.getElementById(near)?.closest('.stop')?.querySelector<HTMLButtonElement>('.listen') : null;
+        if (nb && buttons.indexOf(nb) > i) n = nb;
+        if (!n) { reset(); return; }
+        n.closest('.stop')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setTimeout(() => { if (active === b && myRun === runId) play(n!); }, 1500);
+      };
+      const speakBody = () => {
+        if (active !== b || myRun !== runId) return;
+        parts.forEach((txt, i) => {
+          const u = make(txt);
+          if (i === parts.length - 1) u.onend = next;
+          speechSynthesis.speak(u);
+        });
+      };
+      if (title) {
+        const t = make(title);
+        t.onend = () => { setTimeout(speakBody, 1000); };
+        speechSynthesis.speak(t);
+      } else speakBody();
+    };
     buttons.forEach((b) => {
       b.hidden = false;
       b.addEventListener('click', () => {
@@ -160,38 +210,7 @@ const offlineUrls = [
         speechSynthesis.cancel();
         reset();
         if (was === b) return;
-        const stop = b.closest('.stop')!;
-        const h = stop.querySelector('h2')?.cloneNode(true) as HTMLElement | undefined;
-        h?.querySelector('.stop-number')?.remove(); h?.querySelector('.listen')?.remove();
-        const title = h?.textContent?.replace(/\s+/g, ' ').trim() ?? '';
-        const proseEl = stop.querySelector('.prose')?.cloneNode(true) as HTMLElement | undefined;
-        proseEl?.querySelectorAll('.part-label').forEach((x) => x.remove());
-        const body = proseEl?.textContent?.replace(/\s+/g, ' ').trim() ?? '';
-        const tag = bcp[b.dataset.lang ?? 'en'] ?? 'en-GB';
-        const voice = pickVoice(tag);
-        // In stukken, want sommige telefoons breken lange teksten af. Eerst de titel, 1 seconde stilte, dan het verhaal.
-        const parts = body.match(/[^.!?。！？]+[.!?。！？]*/g) ?? [body];
-        const make = (txt: string) => {
-          const u = new SpeechSynthesisUtterance(txt.trim());
-          u.lang = voice?.lang ?? tag; if (voice) u.voice = voice;
-          u.onerror = () => { if (active === b) reset(); };
-          return u;
-        };
-        const myRun = ++runId;
-        active = b; b.classList.add('is-on'); b.setAttribute('aria-label', b.dataset.stop!); b.title = b.dataset.stop!;
-        const speakBody = () => {
-          if (active !== b || myRun !== runId) return;
-          parts.forEach((txt, i) => {
-            const u = make(txt);
-            if (i === parts.length - 1) u.onend = () => { if (active === b) reset(); };
-            speechSynthesis.speak(u);
-          });
-        };
-        if (title) {
-          const t = make(title);
-          t.onend = () => { setTimeout(speakBody, 1000); };
-          speechSynthesis.speak(t);
-        } else speakBody();
+        play(b);
       });
     });
     addEventListener('pagehide', () => speechSynthesis.cancel());
