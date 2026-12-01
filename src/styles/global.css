@@ -384,6 +384,8 @@ nav { display: flex; align-items: center; gap: .25rem; }
 .hero-listen[hidden] { display: none; }
 .hero .home-listen { display: inline-grid; vertical-align: middle; margin: 0 .25em; width: 2.2rem; height: 2.2rem; color: #fff; border-color: rgba(255,255,255,.55); }
 .hero .home-listen.is-on { background: var(--brass); color: #1b1307; border-color: var(--brass); }
-.hero .home-listen { margin-block: -.7rem; }
 .hero .btn-sample { margin-block: -.4em; }
 .hero .hero-locate { line-height: 1.5; }
+.hero .hero-listen { display: flex; align-items: center; gap: .75rem; }
+.hero .hero-listen[hidden] { display: none; }
+.hero .hero-listen .home-listen { margin: 0; flex: none; }
