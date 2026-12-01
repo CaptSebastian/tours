@@ -394,3 +394,6 @@ nav { display: flex; align-items: center; gap: .25rem; }
 .promo-rotate { transition: opacity .35s ease, transform .35s ease; }
 .promo-rotate.is-out { opacity: 0; transform: translateY(.3em); }
 .promo-word { color: var(--brass-dark, #a5741f); }
+
+/* Ruimte tussen de introductie en het kleine regeltje eronder (credit) */
+.tour-hero .lead + .muted.small { margin-top: 1.1rem; }
