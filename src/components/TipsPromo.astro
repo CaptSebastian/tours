@@ -5,11 +5,33 @@ interface Props { lang: string }
 const { lang } = Astro.props;
 // Het aantal tips telt automatisch mee, zodat de knop altijd klopt.
 const n = getTips(lang).items.length;
+// Wisselende kop: voorlopig alleen in het Engels (test); andere talen houden de vaste titel.
+const rotate = lang === 'en';
+const items = t(lang, 'promo.items').split('|');
+const [pre, post] = t(lang, 'promo.rotate').split('{x}');
 ---
 <aside class="tips-promo">
   <div>
-    <h2>{t(lang, 'promo.title')}</h2>
+    {rotate ? (
+      <>
+        <p class="promo-eyebrow">{t(lang, 'promo.title')}</p>
+        <h2 class="promo-rotate" aria-live="off" data-items={items.join('|')}>{pre}<span class="promo-word">{items[0]}</span>{post}</h2>
+      </>
+    ) : <h2>{t(lang, 'promo.title')}</h2>}
     <p>{t(lang, 'promo.text')}</p>
   </div>
   <a class="button" href={`/${lang}/tips/`}>{t(lang, 'promo.button', { n })}</a>
 </aside>
+
+<script>
+  const h = document.querySelector<HTMLElement>('.promo-rotate');
+  const w = h?.querySelector<HTMLElement>('.promo-word');
+  if (h && w && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const items = (h.dataset.items ?? '').split('|');
+    let i = 0;
+    setInterval(() => {
+      w.classList.add('is-out');
+      setTimeout(() => { i = (i + 1) % items.length; w.textContent = items[i]; w.classList.remove('is-out'); }, 350);
+    }, 3000);
+  }
+</script>

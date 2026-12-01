@@ -389,3 +389,7 @@ nav { display: flex; align-items: center; gap: .25rem; }
 .hero .hero-listen { display: flex; align-items: center; gap: .75rem; }
 .hero .hero-listen[hidden] { display: none; }
 .hero .hero-listen .home-listen { margin: 0; flex: none; }
+.promo-eyebrow { margin: 0 0 .15rem; font-size: .8rem; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.promo-rotate { min-height: 1.3em; }
+.promo-word { display: inline-block; color: var(--brass-dark, #8a6a1f); transition: opacity .35s ease, transform .35s ease; }
+.promo-word.is-out { opacity: 0; transform: translateY(.3em); }
