@@ -391,5 +391,6 @@ nav { display: flex; align-items: center; gap: .25rem; }
 .hero .hero-listen .home-listen { margin: 0; flex: none; }
 .tips-promo .promo-eyebrow { margin: 0 0 .25rem; font-size: .8rem; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
 .promo-rotate { min-height: 1.3em; }
-.promo-word { display: inline-block; color: var(--brass-dark, #8a6a1f); transition: opacity .35s ease, transform .35s ease; }
-.promo-word.is-out { opacity: 0; transform: translateY(.3em); }
+.promo-rotate { transition: opacity .35s ease, transform .35s ease; }
+.promo-rotate.is-out { opacity: 0; transform: translateY(.3em); }
+.promo-word { color: var(--brass-dark, #a5741f); }
