@@ -1,6 +1,5 @@
 {
   "_uitleg": "Zoekopdrachten voor rechtenvrije foto's op Wikimedia Commons, per stop-id. 'q' = zoektermen (eerste die iets oplevert wint), 'pick' = welke goedgekeurde treffer (0 = eerste), of 'file' = een exacte bestandsnaam. Draai daarna de GitHub Action 'Commons images'. 'exclude' = woorden in bestandsnamen die je niet wilt (oude zwart-wit archieffoto's worden altijd al overgeslagen).",
-  "card": "amsterdam-central-station",
   "stops": {
     "amsterdam-central-station": {
       "file": "Amsterdam (NL), Centraal Station -- 2015 -- 7269.jpg"
@@ -161,5 +160,11 @@
   },
   "end": {
     "file": "Amsterdam canal boat.jpg"
+  },
+  "cardPhoto": {
+    "q": [
+      "Damrak Amsterdam",
+      "Damrak"
+    ]
   }
 }

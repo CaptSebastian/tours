@@ -165,6 +165,20 @@ async function runTour(slug) {
     tour.card.image = `/images/commons/${chosenById[cfg.card].name}`;
     tour.cardCredit = credit(chosenById[cfg.card].c);
   }
+  if (cfg.cardPhoto) {
+    const { chosen, alternatives, query } = await choose(cfg.cardPhoto);
+    if (chosen) {
+      const name = `${slug}-card.${EXT}`;
+      await download(chosen.url, join(imgDir, name));
+      tour.card.image = `/images/commons/${name}`;
+      tour.cardCredit = credit(chosen);
+      report.push(`| ▣ | Tourkaart | [${chosen.file.replace(/^File:/, '')}](${chosen.page}) | ${chosen.license} | ${chosen.artist} |`);
+      for (const [i, alt] of alternatives.entries()) {
+        try { await download(alt.url.replace(/\/(\d+)px-/, '/330px-'), join(reviewDir, `card-${i}.${EXT}`), { width: 330, quality: 60 }); } catch {}
+      }
+      if (alternatives.length) report.push(`|  |  | alternatieven (${query}): ${alternatives.map((a, i) => `${i}: ${a.file.replace(/^File:/, '')}`).join(' · ')} | | |`);
+    }
+  }
   if (cfg.end) {
     const { chosen } = await choose(cfg.end);
     if (chosen) {

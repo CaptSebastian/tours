@@ -1,10 +1,10 @@
 {
-  "title": "Central Station Tour 2",
-  "menuTitle": "Central Station 2",
+  "title": "Damrak",
+  "menuTitle": "Damrak",
   "order": 3,
   "map": "https://www.google.com/maps/d/u/0/embed?mid=1Pf78SSa3GSMWBPOTbZExpd888GH3o8o&ehbc=2E312F",
   "card": {
-    "title": "Central Station Tour 2",
+    "title": "Damrak",
     "text": "Choose your favourite language in the menu and enjoy the tour.",
     "image": "/images/commons/cs-tour-2-amsterdam-central-station.webp"
   },
